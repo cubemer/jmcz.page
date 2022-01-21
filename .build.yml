@@ -5,6 +5,6 @@ environment:
 tasks:
 - package: |
     cd $site
-    tar -cvz . > ../site.tar.gz
+    tar -C public -cvz . > ../site.tar.gz
 - upload: |
     acurl -f https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
