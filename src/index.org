@@ -1,0 +1,13 @@
+#+TITLE: JMCZ's Page
+#+date: "2022-01-21T17:23:24-07:00"
+#+description: "a poorly told underdog story"
+#+options: toc:nil
+#+options: num:nil
+
+* Home to the blog posts of Juan
+
+I will ocasionally make updates and add posts here.
+
+** Quick Links
+- [[file:anniversary.org][Latest]]
+- [[file:catalog.html][Catalog]]
