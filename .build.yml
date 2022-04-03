@@ -1,5 +1,7 @@
 image: rockylinux/latest
 oauth: pages.sr.ht/PAGES:RW
+repositories:
+  hugo: https://copr.fedorainfracloud.org/coprs/daftaupe/hugo/repo/epel-7/daftaupe-hugo-epel-7.repo
 packages:
   - hugo
 environment:
