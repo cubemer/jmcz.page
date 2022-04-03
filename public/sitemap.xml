@@ -2,26 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/</loc>
+    <loc>jmcz.page/</loc>
     <lastmod>2022-04-03T13:15:36-06:00</lastmod>
   </url><url>
-    <loc>/note/</loc>
+    <loc>jmcz.page/note/</loc>
     <lastmod>2022-04-03T13:15:36-06:00</lastmod>
   </url><url>
-    <loc>/note/update_from_the_future/</loc>
+    <loc>jmcz.page/note/update_from_the_future/</loc>
     <lastmod>2022-04-03T13:15:36-06:00</lastmod>
   </url><url>
-    <loc>/note/anniversary/</loc>
+    <loc>jmcz.page/note/anniversary/</loc>
     <lastmod>2021-10-16T22:41:33-06:00</lastmod>
   </url><url>
-    <loc>/post/genesis/</loc>
+    <loc>jmcz.page/post/genesis/</loc>
     <lastmod>2020-10-16T15:53:41-06:00</lastmod>
   </url><url>
-    <loc>/post/</loc>
+    <loc>jmcz.page/post/</loc>
     <lastmod>2020-10-16T15:53:41-06:00</lastmod>
   </url><url>
-    <loc>/categories/</loc>
+    <loc>jmcz.page/categories/</loc>
   </url><url>
-    <loc>/tags/</loc>
+    <loc>jmcz.page/tags/</loc>
   </url>
 </urlset>

@@ -12,7 +12,7 @@ tasks:
 - build: |
     cd $repo
     hugo
-    tar -cvz public/ > site.tar.gz
+    tar -C public/ -cvz . > site.tar.gz
     mv site.tar.gz /home/build
 - upload: |
     curl -f --oauth2-bearer $OAUTH2_TOKEN https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
