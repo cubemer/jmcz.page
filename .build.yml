@@ -1,8 +1,8 @@
 image: rockylinux/latest
 oauth: pages.sr.ht/PAGES:RW
 ppackages:
-  - hugo
-  - curl
+    - hugo
+    - curl
 repositories:
   copr:copr.fedorainfracloud.org:daftaupe:hugo: https://copr.fedorainfracloud.org/coprs/daftaupe/hugo/repo/epel-7/daftaupe-hugo-epel-7.repo
 environment:
@@ -11,9 +11,8 @@ environment:
 tasks:
 - build: |
     cd $repo
-    hugo --minify
+    hugo
     tar -cvz public/ > site.tar.gz
     mv site.tar.gz /home/build
 - upload: |
-    ls
     curl -f --oauth2-bearer $OAUTH2_TOKEN https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
