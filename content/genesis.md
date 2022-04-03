@@ -1,14 +1,18 @@
-#+title: "Genesis"
-#+author: "Juan Miguel Carmona Zavala"
-#+date: "2020-10-16T15:53:41-06:00"
-#+description: "Hello and welcome"
-#+options: toc:nil
-#+options: num:nil
-#+HTML_LINK_HOME: index.html
++++
+author = "jmcz"
+title = "Genesis"
+date = "2020-10-16T15:53:41-06:00"
+description = "Hello and welcome."
+draft = false
++++
 
-* Welcome aboard!
+A journey of a thousand miles begins with a single step.
+<!--more-->
 
-** It's nice to have you on SS JMCZ-99.
+# Welcome aboard!
+
+## It's nice to have you on SS JMCZ-99.
+
 
 Hello and welcome, I'm Juan. And this is my weblog about the upcoming adventures I will embark on in cyberspace.
 
@@ -26,8 +30,9 @@ Let me explain why I chose the stack I did.
 
 My entire stack consists of:
 
-- Hugo
-- Github Pages
+* Hugo
+* ~~Github Pages~~
+* sourcehut (builds.sr.ht)[https://builds.sr.ht/]
 
 That is it!
 
@@ -54,9 +59,6 @@ I hope you'll be around for the ride.
 Thank you for reading, be well.
 
 
-#+begin_quote
-All men dream, but not equally. \\
-Those who dream by night in the dusty recesses of their minds, wake in the day to find that it was vanity: \\
-but the dreamers of the day are dangerous men, for they may act on their dreams with open eyes, to make them possible. \\
- -- T.E. Lawrence
-#+end_quote
+> "All men dream, but not equally. Those who dream by night in the dusty recesses of their minds, wake in the day to find that it was vanity: but the dreamers of the day are dangerous men, for they may act on their dreams with open eyes, to make them possible."
+> 
+> -- T.E. Lawrence
