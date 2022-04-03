@@ -1,11 +1,15 @@
-image: alpine/latest
+image: rockylinux/latest
 oauth: pages.sr.ht/PAGES:RW
+packages:
+  - hugo
 environment:
   repo: jmcz.srht.site
   site: jmcz.page
 tasks:
-- package: |
+- build: |
     cd $repo
+    hugo --minify
+- package: |
     tar -C public -cvz . > ../site.tar.gz
 - upload: |
     acurl -f https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz

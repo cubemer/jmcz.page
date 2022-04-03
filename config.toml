@@ -1,3 +1,5 @@
-baseURL = 'http://example.org/'
+baseUrl = "/"
 languageCode = 'en-us'
-title = 'My New Hugo Site'
+title = "jmcz's page"
+theme = "hugo-xmin"
+
