@@ -11,7 +11,8 @@ tasks:
 - build: |
     cd $repo
     hugo --minify
-- package: |
-    tar -C public -cvz . > ../site.tar.gz
+    tar -cvz public/ > site.tar.gz
+    mv site.tar.gz /home/build
 - upload: |
-    acurl -f https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
+    ls
+    curl -f --oauth2-bearer $OAUTH2_TOKEN https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
