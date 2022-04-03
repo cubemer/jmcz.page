@@ -7,7 +7,6 @@ packages:
   - curl
 environment:
   repo: jmcz.srht.site
-  site: jmcz.page
 tasks:
 - build: |
     cd $repo
@@ -15,4 +14,4 @@ tasks:
     tar -cvz public/ > site.tar.gz
     mv site.tar.gz /home/build
 - upload: |
-    curl -f --oauth2-bearer $OAUTH2_TOKEN https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
+    curl -f --oauth2-bearer $OAUTH2_TOKEN https://pages.sr.ht/publish/$repo -Fcontent=@site.tar.gz
