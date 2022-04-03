@@ -1,4 +1,4 @@
-baseUrl = "jmcz.page"
+baseUrl = "/"
 languageCode = 'en-us'
 title = "jmcz's page"
 theme = "hugo-xmin"
