@@ -4,9 +4,10 @@ packages:
 - hut
 environment:
   site: poroq.com
+  repo: jmcz.srht.site
 tasks:
 - package: |
-    cd $site
+    cd $repo
     tar -cvz . > ../site.tar.gz
 - upload: |
     hut pages publish -d $site site.tar.gz
