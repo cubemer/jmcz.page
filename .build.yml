@@ -3,7 +3,7 @@ oauth: pages.sr.ht/PAGES:RW
 packages:
 - hut
 environment:
-  site: jmcz.srht.site
+  site: poroq.com
 tasks:
 - package: |
     cd $site
