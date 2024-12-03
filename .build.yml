@@ -1,18 +1,13 @@
-image: rockylinux/latest
+image: alpine/edge
 oauth: pages.sr.ht/PAGES:RW
-repositories:
-  copr:copr.fedorainfracloud.org:daftaupe:hugo: https://copr.fedorainfracloud.org/coprs/daftaupe/hugo/repo/epel-7/daftaupe-hugo-epel-7.repo
 packages:
-  - hugo
-  - curl
+- hut
 environment:
-  repo: jmcz.srht.site
-  site: jmcz.page
+  site: jmcz.srht.site
 tasks:
-- build: |
-    cd $repo
-    hugo
-    tar -C public/ -cvz . > site.tar.gz
-    mv site.tar.gz /home/build
+- package: |
+    cd $site
+    tar -cvz . > ../site.tar.gz
 - upload: |
-    curl -f --oauth2-bearer $OAUTH2_TOKEN https://pages.sr.ht/publish/$site -Fcontent=@site.tar.gz
+    hut pages publish -d $site site.tar.gz
+
