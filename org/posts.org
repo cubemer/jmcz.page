@@ -1,0 +1,9 @@
+#+STARTUP: indent
+
+* [[file:posts/2024-10-16-microsoldering.org][microsoldering]]
+
+* [[file:/link-that-is-real][update from the future]]
+
+* [[file:/link-that-is-real][anniversary]]
+
+* [[file:posts/2021-10-08-first.org][genesis]]

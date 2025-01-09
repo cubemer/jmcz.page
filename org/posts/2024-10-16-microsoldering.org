@@ -1,0 +1,15 @@
+#+TITLE: microsoldering
+#+AUTHOR: jmcz
+#+DATE: [2024-10-16]
+#+OPTIONS: toc:nil num:nil
+#+EXPORT_FILE_NAME: ../../public/posts/2024-10-16-microsoldering.html
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="/css/style.css"/>
+#+HTML_HEAD: <meta name="apple-mobile-web-app-status-bar-style" content="black">
+#+HTML_HEAD: <meta name="theme-color" content="#111111">
+
+
+a new hobby i've picked up is triaging water damaged motherboards under a microscope.
+
+getting them to work can be as simple as removing the shorted capacitor.
+
+this is totaly awesome.

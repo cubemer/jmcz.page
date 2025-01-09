@@ -3,11 +3,11 @@ oauth: pages.sr.ht/PAGES:RW
 packages:
 - hut
 environment:
-  site: poroq.com
+  site: jmcz.page
   repo: jmcz.srht.site
 tasks:
 - package: |
-    cd $repo
+    cd $repo/public
     tar -cvz . > ../site.tar.gz
 - upload: |
     hut pages publish -d $site site.tar.gz
