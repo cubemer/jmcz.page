@@ -1,9 +1,45 @@
 #+STARTUP: indent
 
-* [[file:/microsoldering][microsoldering]]
+* [[file:posts/microsoldering][microsoldering]]
 
-* [[file:/update-from-the-future][update from the future]]
+* [[file:posts/dns-detective][dns detective]]
 
-* [[file:/anniversary][anniversary]]
+* [[file:posts/update-from-the-future][update from the future]]
 
-* [[file:/genesis][genesis]]
+* [[file:posts/rocky-foundation][rocky foundation]]
+
+* [[file:posts/dom-archaeology][dom archaeology]]
+
+* [[file:posts/anniversary][anniversary]]
+
+* [[file:posts/canbus-whisperer][canbus whisperer]]
+
+* [[file:posts/fortress-hardening][fortress hardening]]
+
+* [[file:posts/register-roulette][register roulette]]
+
+* [[file:posts/css-crimes][css crimes]]
+
+* [[file:posts/resolver-rabbit-hole][resolver rabbit hole]]
+
+* [[file:posts/service-symphony][service symphony]]
+
+* [[file:posts/frame-forensics][frame forensics]]
+
+* [[file:posts/api-autopsy][api autopsy]]
+
+* [[file:posts/deployment-dance][deployment dance]]
+
+* [[file:posts/interrupt-inception][interrupt inception]]
+
+* [[file:posts/nameserver-nightmares][nameserver nightmares]]
+
+* [[file:posts/webpack-wounds][webpack wounds]]
+
+* [[file:posts/silicon-surgery][silicon surgery]]
+
+* [[file:posts/protocol-archaeology][protocol archaeology]]
+
+* [[file:posts/bare-metal-ballet][bare metal ballet]]
+
+* [[file:posts/genesis][genesis]]

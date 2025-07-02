@@ -8,7 +8,7 @@ environment:
 tasks:
 - package: |
     cd $repo/public
-    tar -cvz . > ../site.tar.gz
+    tar -cvz . > ../../site.tar.gz
 - upload: |
     hut pages publish -d $site site.tar.gz
 
