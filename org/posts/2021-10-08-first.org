@@ -1,11 +1,8 @@
 #+TITLE: genesis
+#+DATE: 2021-10-08
 #+AUTHOR: jmcz
-#+DATE: [2021-10-08]
+#+HUGO_SECTION: posts
+#+HUGO_DRAFT: false
 #+OPTIONS: toc:nil num:nil
-#+EXPORT_FILE_NAME: ../../public/posts/2021-10-08-first.html
-#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="/css/style.css"/>
-#+HTML_HEAD: <meta name="apple-mobile-web-app-status-bar-style" content="black">
-#+HTML_HEAD: <meta name="theme-color" content="#111111">
-
 
 and i will use this to ramble about things i find interesting and maybe other things like web-dev

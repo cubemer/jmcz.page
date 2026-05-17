@@ -1,14 +1,18 @@
-image: alpine/edge
+image: nixos/unstable
 oauth: pages.sr.ht/PAGES:RW
 packages:
-- hut
+  - nixos.hugo
+  - nixos.git
+  - nixos.hut
 environment:
   site: jmcz.page
   repo: jmcz.srht.site
 tasks:
-- package: |
-    cd $repo/public
-    tar -cvz . > ../../site.tar.gz
-- upload: |
-    hut pages publish -d $site site.tar.gz
-
+  - build: |
+      cd $repo
+      git submodule update --init --recursive
+      hugo --minify
+  - package: |
+      cd $repo/public
+      tar -cvz . > ../../site.tar.gz
+  - upload: hut pages publish -d $site site.tar.gz

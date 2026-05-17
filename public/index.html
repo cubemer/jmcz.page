@@ -1,305 +1,52 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
 <head>
-<!-- 2025-07-01 Tue 23:59 -->
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>the one and only jmcz's dev weblog</title>
-<meta name="author" content="jmcz" />
-<meta name="generator" content="Org Mode" />
-<style type="text/css">
-  #content { max-width: 60em; margin: auto; }
-  .title  { text-align: center;
-             margin-bottom: .2em; }
-  .subtitle { text-align: center;
-              font-size: medium;
-              font-weight: bold;
-              margin-top:0; }
-  .todo   { font-family: monospace; color: red; }
-  .done   { font-family: monospace; color: green; }
-  .priority { font-family: monospace; color: orange; }
-  .tag    { background-color: #eee; font-family: monospace;
-            padding: 2px; font-size: 80%; font-weight: normal; }
-  .timestamp { color: #bebebe; }
-  .timestamp-kwd { color: #5f9ea0; }
-  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
-  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
-  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
-  .underline { text-decoration: underline; }
-  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
-  p.verse { margin-left: 3%; }
-  pre {
-    border: 1px solid #e6e6e6;
-    border-radius: 3px;
-    background-color: #f2f2f2;
-    padding: 8pt;
-    font-family: monospace;
-    overflow: auto;
-    margin: 1.2em;
-  }
-  pre.src {
-    position: relative;
-    overflow: auto;
-  }
-  pre.src:before {
-    display: none;
-    position: absolute;
-    top: -8px;
-    right: 12px;
-    padding: 3px;
-    color: #555;
-    background-color: #f2f2f299;
-  }
-  pre.src:hover:before { display: inline; margin-top: 14px;}
-  /* Languages per Org manual */
-  pre.src-asymptote:before { content: 'Asymptote'; }
-  pre.src-awk:before { content: 'Awk'; }
-  pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-C:before { content: 'C'; }
-  /* pre.src-C++ doesn't work in CSS */
-  pre.src-clojure:before { content: 'Clojure'; }
-  pre.src-css:before { content: 'CSS'; }
-  pre.src-D:before { content: 'D'; }
-  pre.src-ditaa:before { content: 'ditaa'; }
-  pre.src-dot:before { content: 'Graphviz'; }
-  pre.src-calc:before { content: 'Emacs Calc'; }
-  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
-  pre.src-fortran:before { content: 'Fortran'; }
-  pre.src-gnuplot:before { content: 'gnuplot'; }
-  pre.src-haskell:before { content: 'Haskell'; }
-  pre.src-hledger:before { content: 'hledger'; }
-  pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
-  pre.src-latex:before { content: 'LaTeX'; }
-  pre.src-ledger:before { content: 'Ledger'; }
-  pre.src-lisp:before { content: 'Lisp'; }
-  pre.src-lilypond:before { content: 'Lilypond'; }
-  pre.src-lua:before { content: 'Lua'; }
-  pre.src-matlab:before { content: 'MATLAB'; }
-  pre.src-mscgen:before { content: 'Mscgen'; }
-  pre.src-ocaml:before { content: 'Objective Caml'; }
-  pre.src-octave:before { content: 'Octave'; }
-  pre.src-org:before { content: 'Org mode'; }
-  pre.src-oz:before { content: 'OZ'; }
-  pre.src-plantuml:before { content: 'Plantuml'; }
-  pre.src-processing:before { content: 'Processing.js'; }
-  pre.src-python:before { content: 'Python'; }
-  pre.src-R:before { content: 'R'; }
-  pre.src-ruby:before { content: 'Ruby'; }
-  pre.src-sass:before { content: 'Sass'; }
-  pre.src-scheme:before { content: 'Scheme'; }
-  pre.src-screen:before { content: 'Gnu Screen'; }
-  pre.src-sed:before { content: 'Sed'; }
-  pre.src-sh:before { content: 'shell'; }
-  pre.src-sql:before { content: 'SQL'; }
-  pre.src-sqlite:before { content: 'SQLite'; }
-  /* additional languages in org.el's org-babel-load-languages alist */
-  pre.src-forth:before { content: 'Forth'; }
-  pre.src-io:before { content: 'IO'; }
-  pre.src-J:before { content: 'J'; }
-  pre.src-makefile:before { content: 'Makefile'; }
-  pre.src-maxima:before { content: 'Maxima'; }
-  pre.src-perl:before { content: 'Perl'; }
-  pre.src-picolisp:before { content: 'Pico Lisp'; }
-  pre.src-scala:before { content: 'Scala'; }
-  pre.src-shell:before { content: 'Shell Script'; }
-  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
-  /* additional language identifiers per "defun org-babel-execute"
-       in ob-*.el */
-  pre.src-cpp:before  { content: 'C++'; }
-  pre.src-abc:before  { content: 'ABC'; }
-  pre.src-coq:before  { content: 'Coq'; }
-  pre.src-groovy:before  { content: 'Groovy'; }
-  /* additional language identifiers from org-babel-shell-names in
-     ob-shell.el: ob-shell is the only babel language using a lambda to put
-     the execution function name together. */
-  pre.src-bash:before  { content: 'bash'; }
-  pre.src-csh:before  { content: 'csh'; }
-  pre.src-ash:before  { content: 'ash'; }
-  pre.src-dash:before  { content: 'dash'; }
-  pre.src-ksh:before  { content: 'ksh'; }
-  pre.src-mksh:before  { content: 'mksh'; }
-  pre.src-posh:before  { content: 'posh'; }
-  /* Additional Emacs modes also supported by the LaTeX listings package */
-  pre.src-ada:before { content: 'Ada'; }
-  pre.src-asm:before { content: 'Assembler'; }
-  pre.src-caml:before { content: 'Caml'; }
-  pre.src-delphi:before { content: 'Delphi'; }
-  pre.src-html:before { content: 'HTML'; }
-  pre.src-idl:before { content: 'IDL'; }
-  pre.src-mercury:before { content: 'Mercury'; }
-  pre.src-metapost:before { content: 'MetaPost'; }
-  pre.src-modula-2:before { content: 'Modula-2'; }
-  pre.src-pascal:before { content: 'Pascal'; }
-  pre.src-ps:before { content: 'PostScript'; }
-  pre.src-prolog:before { content: 'Prolog'; }
-  pre.src-simula:before { content: 'Simula'; }
-  pre.src-tcl:before { content: 'tcl'; }
-  pre.src-tex:before { content: 'TeX'; }
-  pre.src-plain-tex:before { content: 'Plain TeX'; }
-  pre.src-verilog:before { content: 'Verilog'; }
-  pre.src-vhdl:before { content: 'VHDL'; }
-  pre.src-xml:before { content: 'XML'; }
-  pre.src-nxml:before { content: 'XML'; }
-  /* add a generic configuration mode; LaTeX export needs an additional
-     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
-  pre.src-conf:before { content: 'Configuration File'; }
+	<meta name="generator" content="Hugo 0.145.0"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>the one and only jmcz&#39;s weblog</title>
 
-  table { border-collapse:collapse; }
-  caption.t-above { caption-side: top; }
-  caption.t-bottom { caption-side: bottom; }
-  td, th { vertical-align:top;  }
-  th.org-right  { text-align: center;  }
-  th.org-left   { text-align: center;   }
-  th.org-center { text-align: center; }
-  td.org-right  { text-align: right;  }
-  td.org-left   { text-align: left;   }
-  td.org-center { text-align: center; }
-  dt { font-weight: bold; }
-  .footpara { display: inline; }
-  .footdef  { margin-bottom: 1em; }
-  .figure { padding: 1em; }
-  .figure p { text-align: center; }
-  .equation-container {
-    display: table;
-    text-align: center;
-    width: 100%;
-  }
-  .equation {
-    vertical-align: middle;
-  }
-  .equation-label {
-    display: table-cell;
-    text-align: right;
-    vertical-align: middle;
-  }
-  .inlinetask {
-    padding: 10px;
-    border: 2px solid gray;
-    margin: 10px;
-    background: #ffffcc;
-  }
-  #org-div-home-and-up
-   { text-align: right; font-size: 70%; white-space: nowrap; }
-  textarea { overflow-x: auto; }
-  .linenr { font-size: smaller }
-  .code-highlighted { background-color: #ffff00; }
-  .org-info-js_info-navigation { border-style: none; }
-  #org-info-js_console-label
-    { font-size: 10px; font-weight: bold; white-space: nowrap; }
-  .org-info-js_search-highlight
-    { background-color: #ffff00; color: #000000; font-weight: bold; }
-  .org-svg { }
-</style>
-<link rel="stylesheet" type="text/css" href="/css/style.css"/>
-<meta name="apple-mobile-web-app-status-bar-style" content="black" />
-<meta name="theme-color" content="#111111" />
+    <link rel="stylesheet" href="/css/main.css">
+
+
+      <script src="/js/main.js"></script>
+
+
 </head>
 <body>
-<div id="content" class="content">
-<h1 class="title">the one and only jmcz's dev weblog</h1>
-<p>
-if you find any value in these ramblings call your mom and tell her you love her
-</p>
-<div id="outline-container-orgec383da" class="outline-2">
-<h2 id="orgec383da">posts</h2>
-<div class="outline-text-2" id="text-orgec383da">
-</div>
-<div id="outline-container-orgf6eaeff" class="outline-3">
-<h3 id="orgf6eaeff"><a href="posts/microsoldering">microsoldering</a></h3>
+  <header>
+    <h1>the one and only jmcz&#39;s weblog</h1>
+
+  <nav>
+    <ul>
+    <li>
+      <a aria-current="page" class="active" href="/">home</a>
+    </li>
+    <li>
+      <a href="/posts/">posts</a>
+    </li>
+    </ul>
+  </nav>
+
+
+  </header>
+  <main>
+    
+  <h1>home</h1>
+  <p>this is the philosophy line where the motto of the blog goes</p>
+
+  
+    <h2><a href="/posts/2021-10-08-first/">genesis</a></h2>
+    <p>and i will use this to ramble about things i find interesting and maybe other things like web-dev</p>
+  
+
+  </main>
+  <footer>
+    <div>
+<p>&copy; 2026, the one and only jmcz&#39;s weblog</p>
+<p>made in usa</p>
 </div>
 
-<div id="outline-container-org4e96cfc" class="outline-3">
-<h3 id="org4e96cfc"><a href="posts/dns-detective">dns detective</a></h3>
-</div>
-
-<div id="outline-container-orgbf434d1" class="outline-3">
-<h3 id="orgbf434d1"><a href="posts/update-from-the-future">update from the future</a></h3>
-</div>
-
-<div id="outline-container-orge8f3601" class="outline-3">
-<h3 id="orge8f3601"><a href="posts/rocky-foundation">rocky foundation</a></h3>
-</div>
-
-<div id="outline-container-orgb8fe03f" class="outline-3">
-<h3 id="orgb8fe03f"><a href="posts/dom-archaeology">dom archaeology</a></h3>
-</div>
-
-<div id="outline-container-org4c9ab28" class="outline-3">
-<h3 id="org4c9ab28"><a href="posts/anniversary">anniversary</a></h3>
-</div>
-
-<div id="outline-container-orgd849a77" class="outline-3">
-<h3 id="orgd849a77"><a href="posts/canbus-whisperer">canbus whisperer</a></h3>
-</div>
-
-<div id="outline-container-org363093a" class="outline-3">
-<h3 id="org363093a"><a href="posts/fortress-hardening">fortress hardening</a></h3>
-</div>
-
-<div id="outline-container-org3cb75a9" class="outline-3">
-<h3 id="org3cb75a9"><a href="posts/register-roulette">register roulette</a></h3>
-</div>
-
-<div id="outline-container-org7166e6f" class="outline-3">
-<h3 id="org7166e6f"><a href="posts/css-crimes">css crimes</a></h3>
-</div>
-
-<div id="outline-container-org113551f" class="outline-3">
-<h3 id="org113551f"><a href="posts/resolver-rabbit-hole">resolver rabbit hole</a></h3>
-</div>
-
-<div id="outline-container-orgd0a2b18" class="outline-3">
-<h3 id="orgd0a2b18"><a href="posts/service-symphony">service symphony</a></h3>
-</div>
-
-<div id="outline-container-orgad5e351" class="outline-3">
-<h3 id="orgad5e351"><a href="posts/frame-forensics">frame forensics</a></h3>
-</div>
-
-<div id="outline-container-org06f0ec7" class="outline-3">
-<h3 id="org06f0ec7"><a href="posts/api-autopsy">api autopsy</a></h3>
-</div>
-
-<div id="outline-container-orgac234b3" class="outline-3">
-<h3 id="orgac234b3"><a href="posts/deployment-dance">deployment dance</a></h3>
-</div>
-
-<div id="outline-container-orgb97d8ac" class="outline-3">
-<h3 id="orgb97d8ac"><a href="posts/interrupt-inception">interrupt inception</a></h3>
-</div>
-
-<div id="outline-container-org9c16311" class="outline-3">
-<h3 id="org9c16311"><a href="posts/nameserver-nightmares">nameserver nightmares</a></h3>
-</div>
-
-<div id="outline-container-orgbc02b17" class="outline-3">
-<h3 id="orgbc02b17"><a href="posts/webpack-wounds">webpack wounds</a></h3>
-</div>
-
-<div id="outline-container-org013c4f5" class="outline-3">
-<h3 id="org013c4f5"><a href="posts/silicon-surgery">silicon surgery</a></h3>
-</div>
-
-<div id="outline-container-orga86c21e" class="outline-3">
-<h3 id="orga86c21e"><a href="posts/protocol-archaeology">protocol archaeology</a></h3>
-</div>
-
-<div id="outline-container-org5a5f229" class="outline-3">
-<h3 id="org5a5f229"><a href="posts/bare-metal-ballet">bare metal ballet</a></h3>
-</div>
-
-<div id="outline-container-org2de5326" class="outline-3">
-<h3 id="org2de5326"><a href="posts/genesis">genesis</a></h3>
-</div>
-</div>
-</div>
-<div id="postamble" class="status">
-<p class="author">Author: jmcz</p>
-<p class="date">Created: 2025-07-01 Tue 23:59</p>
-<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
-</div>
+  </footer>
 </body>
 </html>
