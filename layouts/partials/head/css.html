@@ -1,0 +1,9 @@
+{{- /* thasso's main.css first, then this site's additions on top */ -}}
+{{- $css := slice (resources.Get "css/main.css") (resources.Get "css/site.css") | resources.Concat "css/bundle.css" }}
+{{- if eq hugo.Environment "development" }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- else }}
+  {{- with $css | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+  {{- end }}
+{{- end }}

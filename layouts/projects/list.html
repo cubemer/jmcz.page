@@ -1,0 +1,9 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ with .RegularPages.ByWeight }}
+    {{ partial "project-list.html" . }}
+  {{ else }}
+    <p class="muted">nothing public yet.</p>
+  {{ end }}
+{{ end }}

@@ -6,3 +6,28 @@ theme = "thasso"
 [params]
 author = "jmcz"
 description = "emacs user in training"
+tagline = "software · lasers · hardware · cars · longmont, co"
+
+# home page links, in order. add email / linkedin / resume when you're ready.
+[[params.links]]
+name = "github"
+url = "https://github.com/cubemer"
+
+[[params.links]]
+name = "poroq labs"
+url = "https://poroq.com"
+
+[[menus.main]]
+name = "home"
+pageRef = "/"
+weight = 10
+
+[[menus.main]]
+name = "posts"
+pageRef = "/posts"
+weight = 20
+
+[[menus.main]]
+name = "projects"
+pageRef = "/projects"
+weight = 30

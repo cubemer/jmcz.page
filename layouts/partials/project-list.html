@@ -1,0 +1,11 @@
+<ul class="entries">
+  {{ range . }}
+  <li>
+    <span>
+      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+      {{ with .Description }}<span class="desc">{{ . }}</span>{{ end }}
+    </span>
+    {{ with .Params.status }}<span class="status">{{ . }}</span>{{ end }}
+  </li>
+  {{ end }}
+</ul>

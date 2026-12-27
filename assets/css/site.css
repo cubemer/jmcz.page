@@ -1,0 +1,38 @@
+/* additions on top of thasso. same palette: #F7F5F4 / #111 / #0c0a09 / #007AFF */
+
+section { margin-top: 2.5rem; }
+
+section h2 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  border-top: 1px solid #0c0a09;
+  padding-top: 0.5rem;
+  margin: 0 0 0.75rem;
+}
+
+.intro p { margin: 0 0 1rem; }
+
+.tagline,
+.muted,
+.desc,
+.status,
+main time { color: #57534e; }
+
+.tagline { font-size: 0.85rem; }
+
+main ul.links {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+main ul.links li { flex: 0 0 auto; }
+
+main ul.entries { gap: 0.6rem; }
+main ul.entries li { gap: 1rem; align-items: baseline; }
+.desc { display: block; font-size: 0.9rem; }
+.status, main ul.entries time { font-size: 0.8rem; white-space: nowrap; }
+
+.lede { font-size: 1.1rem; }
+main ul.meta { gap: 0.25rem; font-size: 0.9rem; }
+main ul.meta li > span:first-child { color: #57534e; }

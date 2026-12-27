@@ -1,0 +1,29 @@
+{{ define "main" }}
+<section class="intro">
+  {{ .Content }}
+  {{ with site.Params.tagline }}<p class="tagline">{{ . }}</p>{{ end }}
+  {{ with site.Params.links }}
+  <ul class="links">
+    {{ range . }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}
+  </ul>
+  {{ end }}
+</section>
+
+{{ with (where site.RegularPages "Section" "projects").ByWeight }}
+<section>
+  <h2>projects</h2>
+  {{ partial "project-list.html" . }}
+</section>
+{{ end }}
+
+{{ with first 5 (where site.RegularPages "Section" "posts") }}
+<section>
+  <h2>posts</h2>
+  <ul class="entries">
+    {{ range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a><time datetime="{{ .Date | time.Format "2006-01-02" }}">{{ .Date | time.Format "2006-01-02" }}</time></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}

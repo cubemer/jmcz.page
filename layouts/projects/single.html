@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+  <ul class="meta">
+    {{ with .Params.status }}<li><span>status</span><span>{{ . }}</span></li>{{ end }}
+    {{ with .Params.live }}<li><span>live</span><a href="{{ . }}">{{ . | replaceRE "^https?://" "" }}</a></li>{{ end }}
+    {{ with .Params.repo }}<li><span>source</span><a href="{{ . }}">{{ . | replaceRE "^https?://" "" }}</a></li>{{ end }}
+    {{ with .Params.stack }}<li><span>stack</span><span>{{ delimit . ", " }}</span></li>{{ end }}
+  </ul>
+  <article>
+    {{ .Content }}
+  </article>
+{{ end }}
