@@ -1,5 +1,5 @@
 baseURL = "https://jmcz.page"
-languageCode = "en-us"
+locale = "en-us"
 title = "the one and only jmcz's weblog"
 theme = "thasso"
 
