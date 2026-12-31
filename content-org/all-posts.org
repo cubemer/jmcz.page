@@ -1,0 +1,5 @@
+#+hugo_base_dir: ../
+#+hugo_section: posts
+#+author: jmcz
+
+* posts

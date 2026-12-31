@@ -2,7 +2,13 @@ baseURL = "https://jmcz.page"
 locale = "en-us"
 title = "the one and only jmcz's weblog"
 theme = "thasso"
+capitalizeListTitles = false
 
 [params]
 author = "jmcz"
 description = "emacs user in training"
+
+# ox-hugo writes poems (org verse blocks) as raw html; let hugo render it.
+# safe here: every post is written by me.
+[markup.goldmark.renderer]
+unsafe = true
