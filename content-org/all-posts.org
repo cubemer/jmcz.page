@@ -1,245 +1,949 @@
 #+hugo_base_dir: ../
 #+hugo_section: posts
 #+author: jmcz
+#+options: ^:{}
 
 * posts
-** TODO Q1 2015 review                                        :review:
+** DONE Q1 2015 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2015-Q1-Review
 :EXPORT_DATE: 2015-03-31
 :END:
-** TODO Q2 2015 review                                        :review:
+before the timeline starts: heartbleed (cve-2014-0160) was disclosed on april 7, 2014.
+
+*** shipped this quarter
+- jan 9: [[https://blog.rust-lang.org/2015/01/09/Rust-1.0-alpha.html][rust 1.0 alpha]]. the rust team shipped the 1.0 alpha, freezing most of the language ahead of the stable release.
+- jan 14: [[https://en.wikipedia.org/wiki/Io.js][io.js 1.0.0]]. the io.js fork of node.js published its first release with a much newer v8 and es6 features.
+- jan 16: [[https://devblogs.microsoft.com/typescript/announcing-typescript-1-4/][typescript 1.4]]. typescript 1.4 added union types, type aliases, type guards and template strings.
+- feb 6: [[https://nodejs.org/en/blog/release/v0.12.0][node.js 0.12]]. node.js 0.12.0 was released after nearly two years of 0.11 development builds.
+- feb 15: [[https://babeljs.io/blog/2015/02/15/not-born-to-die][6to5 renamed babel]]. the 6to5 es6 transpiler was renamed babel to reflect a scope beyond es6-to-es5.
+- mar 5: [[https://devblogs.microsoft.com/typescript/angular-2-built-on-typescript/][angular 2 adopts typescript]]. at ng-conf the angular team announced angular 2 would be built with typescript instead of atscript.
+- mar 10: [[https://legacy.reactjs.org/blog/2015/03/10/react-v0.13.html][react 0.13]]. react 0.13 added support for es6 classes as components.
+- mar 26: [[https://legacy.reactjs.org/blog/2015/03/26/introducing-react-native.html][react native open sourced]]. facebook open sourced react native for ios at its f8 conference.
+*** what i built
+- opened my github account on january 20.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2015 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2015-Q2-Review
 :EXPORT_DATE: 2015-06-30
 :END:
-** TODO Q3 2015 review                                        :review:
+*** shipped this quarter
+- apr 10: [[https://en.wikipedia.org/wiki/GNU_Emacs][emacs 24.5]]. gnu emacs 24.5 was released as a bug-fix update to the 24 series.
+- apr 23: [[https://www.electronjs.org/blog/electron][atom shell renamed electron]]. github renamed atom shell, the framework under the atom editor, to electron.
+- apr 29: [[https://en.wikipedia.org/wiki/Visual_Studio_Code][visual studio code preview]]. microsoft announced visual studio code at build as a free cross-platform editor preview.
+- may 14: [[https://en.wikipedia.org/wiki/HTTP/2][http/2 published (rfc 7540)]]. the ietf published the http/2 specification as rfc 7540.
+- may 15: [[https://blog.rust-lang.org/2015/05/15/Rust-1.0.html][rust 1.0]]. rust 1.0 was released as the first stable version of the language.
+- jun 17: [[https://en.wikipedia.org/wiki/ECMAScript_version_history][ecmascript 2015 (es6) approved]]. ecma's general assembly approved ecmascript 2015, adding classes, modules, arrow functions, promises and let/const.
+- jun 17: [[https://en.wikipedia.org/wiki/WebAssembly][webassembly announced]]. engineers from mozilla, google, microsoft and apple announced webassembly as a shared binary format for the web.
+- jun 25: [[https://en.wikipedia.org/wiki/Atom_(text_editor)][atom 1.0]]. github released atom 1.0, the first stable version of its hackable text editor.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2015 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2015-Q3-Review
 :EXPORT_DATE: 2015-09-30
 :END:
-** TODO Q4 2015 review                                        :review:
+*** shipped this quarter
+- jul 20: [[https://devblogs.microsoft.com/typescript/announcing-typescript-1-5/][typescript 1.5]]. typescript 1.5 shipped es6 modules, destructuring, decorators and tsconfig.json support.
+- jul 29: [[https://en.wikipedia.org/wiki/Microsoft_Edge][windows 10 and microsoft edge]]. microsoft released windows 10 with edge as the new default browser replacing internet explorer.
+- aug 14: [[https://github.com/reduxjs/redux/releases/tag/v1.0.0][redux 1.0]]. redux 1.0 was released as a predictable state container for javascript apps.
+- aug 19: [[https://go.dev/blog/go1.5][go 1.5]]. go 1.5 shipped with a compiler and runtime written entirely in go and a concurrent garbage collector.
+- sep 8: [[https://nodejs.org/en/blog/release/v4.0.0][node.js 4.0]]. node.js 4.0.0 merged the io.js and node.js codebases into one release under the node.js foundation.
+- sep 14: [[https://engineering.fb.com/2015/09/14/developer-tools/react-native-for-android-how-we-built-the-first-cross-platform-react-native-app/][react native for android]]. facebook released android support for react native.
+- sep 16: [[https://devblogs.microsoft.com/typescript/announcing-typescript-1-6/][typescript 1.6 (jsx)]]. typescript 1.6 added jsx support, making typed react components possible in .tsx files.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2015 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2015-Q4-Review
 :EXPORT_DATE: 2015-12-31
 :END:
-** TODO Q1 2016 review                                        :review:
+*** shipped this quarter
+- oct 7: [[https://legacy.reactjs.org/blog/2015/10/07/react-v0.14.html][react 0.14]]. react 0.14 split react and react-dom into separate packages and introduced stateless function components.
+- oct 29: [[https://babeljs.io/blog/2015/10/29/6.0.0][babel 6]]. babel 6 was released with a modular plugin and preset architecture.
+- oct 29: [[https://nodejs.org/en/blog/release/v5.0.0][node.js 5.0]]. node.js 5.0.0 was released, bundling npm 3 with its flatter dependency tree.
+- nov 18: [[https://code.visualstudio.com/blogs/2015/11/17/announcing-visual-studio-code-beta][vs code open sourced]]. microsoft open sourced visual studio code on github and moved it to beta with extension support.
+- nov 30: [[https://devblogs.microsoft.com/typescript/announcing-typescript-1-7/][typescript 1.7]]. typescript 1.7 added async/await for es6 targets and polymorphic this types.
+- dec 3: [[https://letsencrypt.org/2015/12/03/entering-public-beta.html][let's encrypt public beta]]. let's encrypt entered public beta, offering free automated tls certificates to anyone.
+- dec 15: [[https://blog.angularjs.org/2015/12/angular-2-beta.html][angular 2 beta]]. the angular team announced that angular 2 had reached beta.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2016 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2016-Q1-Review
 :EXPORT_DATE: 2016-03-31
 :END:
-** TODO Q2 2016 review                                        :review:
+*** shipped this quarter
+- feb 15: [[https://blog.jetbrains.com/kotlin/2016/02/kotlin-1-0-released-pragmatic-language-for-jvm-and-android/][kotlin 1.0]]. jetbrains released kotlin 1.0, the first stable version of the language.
+- feb 17: [[https://go.dev/blog/go1.6][go 1.6]]. go 1.6 was released with http/2 support in the standard library and vendoring enabled by default.
+- feb 22: [[https://devblogs.microsoft.com/typescript/announcing-typescript-1-8-2/][typescript 1.8]]. typescript 1.8 added string literal types, module augmentation and the ability to compile javascript files.
+- mar 1: [[https://en.wikipedia.org/wiki/DROWN_attack][drown attack disclosed]]. researchers disclosed the drown attack, which broke tls on servers that still supported sslv2.
+- mar 22: [[https://en.wikipedia.org/wiki/Npm_left-pad_incident][left-pad unpublished from npm]]. the 11-line left-pad package was unpublished from npm, breaking builds of babel, react and thousands of projects.
+- mar 30: [[https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux][bash on windows announced]]. microsoft announced bash on ubuntu on windows, the first windows subsystem for linux, at build 2016.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2016 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2016-Q2-Review
 :EXPORT_DATE: 2016-06-30
 :END:
-** TODO Q3 2016 review                                        :review:
+*** shipped this quarter
+- apr 7: [[https://legacy.reactjs.org/blog/2016/04/07/react-v15.html][react 15]]. react jumped from 0.14 to 15.0, dropping data-reactid attributes and signalling production stability.
+- apr 12: [[https://letsencrypt.org/2016/04/12/leaving-beta-new-sponsors.html][let's encrypt leaves beta]]. let's encrypt left beta after issuing more than 1.7 million certificates.
+- apr 14: [[https://code.visualstudio.com/blogs/2016/04/14/vscode-1.0][vs code 1.0]]. visual studio code reached version 1.0 a year after its first preview.
+- apr 26: [[https://nodejs.org/en/blog/release/v6.0.0][node.js 6.0]]. node.js 6.0.0 was released with coverage of about 93 percent of es2015 features.
+- may 2: [[https://github.com/angular/angular/blob/main/CHANGELOG_ARCHIVE.md][angular 2 release candidate]]. angular 2 reached its first release candidate with packages moved to the @angular scope.
+- may 11: [[https://www.electronjs.org/blog/electron-1-0][electron 1.0]]. github released electron 1.0, marking api stability for the desktop app framework.
+- may 18: [[https://firebase.blog/posts/2016/05/firebase-expands-to-become-unified-app-platform][firebase expands at google i/o]]. google relaunched firebase as a unified app platform with analytics, cloud messaging, storage, hosting and remote config.
+- jun 27: [[https://devblogs.microsoft.com/dotnet/announcing-net-core-1-0/][.net core 1.0]]. microsoft released .net core 1.0, an open source cross-platform .net runtime.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2016 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2016-Q3-Review
 :EXPORT_DATE: 2016-09-30
 :END:
-** TODO Q4 2016 review                                        :review:
+*** shipped this quarter
+- jul 22: [[https://legacy.reactjs.org/blog/2016/07/22/create-apps-with-no-configuration.html][create-react-app]]. facebook released create-react-app, a zero-configuration tool for starting react projects.
+- aug 15: [[https://go.dev/blog/go1.7][go 1.7]]. go 1.7 was released with the context package in the standard library and a new ssa compiler backend.
+- sep 14: [[https://blog.angularjs.org/2016/09/angular2-final.html][angular 2.0 final]]. angular 2.0.0 was released as a full rewrite of angularjs in typescript.
+- sep 17: [[https://en.wikipedia.org/wiki/GNU_Emacs][emacs 25.1]]. gnu emacs 25.1 was released with dynamic module loading and the xwidgets embedded browser.
+- sep 22: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-0/][typescript 2.0]]. typescript 2.0 added strict null checks, control-flow type analysis and @types packages on npm.
+- sep 30: [[https://medium.com/the-vue-point/vue-2-0-is-here-ef1f26acf4b8][vue 2.0]]. vue 2.0 was released with a rewritten virtual dom renderer and server-side rendering support.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2016 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2016-Q4-Review
 :EXPORT_DATE: 2016-12-31
 :END:
-** TODO Q1 2017 review                                        :review:
+*** shipped this quarter
+- oct 11: [[https://engineering.fb.com/2016/10/11/web/yarn-a-new-package-manager-for-javascript/][yarn announced]]. facebook, google, exponent and tilde released yarn, an npm-compatible package manager with lockfiles and offline caching.
+- oct 21: [[https://en.wikipedia.org/wiki/DDoS_attacks_on_Dyn][dyn dns ddos attack]]. a mirai botnet ddos on dns provider dyn took github, twitter, npm and other sites offline for hours.
+- oct 25: [[https://vercel.com/blog/next][next.js announced]]. zeit open sourced next.js, a framework for server-rendered react apps with file-based routing.
+- oct 25: [[https://nodejs.org/en/blog/release/v7.0.0][node.js 7.0]]. node.js 7.0.0 was released with v8 5.4 and async/await available behind a flag.
+- nov 16: [[https://en.wikipedia.org/wiki/Microsoft_and_open_source][microsoft joins the linux foundation]]. microsoft joined the linux foundation as a platinum member at its connect() developer event.
+- nov 26: [[https://svelte.dev/blog/frameworks-without-the-framework][svelte announced]]. rich harris introduced svelte, a framework that compiles components to plain javascript at build time.
+- dec 7: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-1/][typescript 2.1]]. typescript 2.1 added async/await for es5 targets, object spread and rest, keyof and mapped types.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2017 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2017-Q1-Review
 :EXPORT_DATE: 2017-03-31
 :END:
-** TODO Q2 2017 review                                        :review:
+*** shipped this quarter
+- jan 10: [[https://jlongster.com/A-Prettier-Formatter][prettier released]]. james long released prettier, an opinionated javascript code formatter.
+- jan 17: [[https://medium.com/webpack/webpack-2-and-beyond-40520af9067f][webpack 2]]. webpack 2 was released with native es module support and tree shaking.
+- jan 31: [[https://about.gitlab.com/blog/2017/02/01/gitlab-dot-com-database-incident/][gitlab database outage]]. an engineer accidentally deleted gitlab.com's production database directory, causing hours of downtime and six hours of lost data.
+- feb 16: [[https://go.dev/blog/go1.8][go 1.8]]. go 1.8 was released with faster garbage collection pauses, http/2 push and graceful http server shutdown.
+- feb 23: [[https://security.googleblog.com/2017/02/announcing-first-sha1-collision.html][sha-1 collision (shattered)]]. google and cwi amsterdam published the first practical sha-1 collision, two different pdfs with the same hash.
+- feb 23: [[https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/][cloudbleed disclosed]]. cloudflare disclosed a parser bug that leaked memory containing private data from customer sites into cached pages.
+- feb 28: [[https://aws.amazon.com/message/41926/][aws s3 us-east-1 outage]]. a mistyped command during debugging took down amazon s3 in us-east-1 and much of the web for hours.
+- mar 23: [[https://blog.angular.dev/angular-4-0-0-now-available-9cbe5ff3b4dc][angular 4]]. angular 4.0.0 was released, skipping version 3 to align package numbers and shrinking generated code.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2017 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2017-Q2-Review
 :EXPORT_DATE: 2017-06-30
 :END:
-** TODO Q3 2017 review                                        :review:
+*** shipped this quarter
+- apr 7: [[https://legacy.reactjs.org/blog/2017/04/07/react-v15.5.0.html][react 15.5]]. react 15.5 deprecated react.proptypes and react.createclass, moving them to separate packages ahead of react 16.
+- apr 21: [[https://en.wikipedia.org/wiki/GNU_Emacs][emacs 25.2]]. gnu emacs 25.2 was released as a bug-fix update to 25.1.
+- apr 27: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-3/][typescript 2.3]]. typescript 2.3 added the --strict flag, async iterators and type checking of javascript files with @ts-check.
+- may 12: [[https://en.wikipedia.org/wiki/WannaCry_ransomware_attack][wannacry ransomware]]. the wannacry ransomware worm spread worldwide through the eternalblue smb exploit, hitting over 200,000 computers.
+- may 18: [[https://legacy.reactjs.org/blog/2017/05/18/whats-new-in-create-react-app.html][create-react-app 1.0]]. create-react-app 1.0 shipped with webpack 2, dynamic import code splitting and progressive web app defaults.
+- may 30: [[https://nodejs.org/en/blog/release/v8.0.0][node.js 8.0]]. node.js 8.0.0 was released with npm 5, native async/await without flags and n-api.
+- jun 19: [[https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b][webpack 3]]. webpack 3 was released with scope hoisting and magic comments for naming dynamic import chunks.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2017 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2017-Q3-Review
 :EXPORT_DATE: 2017-09-30
 :END:
-** TODO Q4 2017 review                                        :review:
+*** shipped this quarter
+- jul 6: [[https://www.gatsbyjs.com/blog/gatsby-v1/][gatsby v1]]. gatsby 1.0 was released with a graphql data layer and plugin system for react static sites.
+- aug 24: [[https://go.dev/blog/go1.9][go 1.9]]. go 1.9 was released with type aliases, sync.map and parallel compilation of functions.
+- sep 7: [[https://engineering.fb.com/2017/09/07/web/announcing-yarn-1-0/][yarn 1.0]]. yarn 1.0 was released with workspaces for monorepos and an auto-merging lockfile.
+- sep 7: [[https://en.wikipedia.org/wiki/2017_Equifax_data_breach][equifax breach disclosed]]. equifax disclosed a breach exposing data of about 143 million people through an unpatched apache struts flaw.
+- sep 12: [[https://en.wikipedia.org/wiki/Atom_(text_editor)][atom-ide]]. github and facebook announced atom-ide, bringing language-server features like autocomplete and go-to-definition to atom.
+- sep 22: [[https://engineering.fb.com/2017/09/22/web/relicensing-react-jest-flow-and-immutable-js/][react relicensed to mit]]. facebook announced it would relicense react, jest, flow and immutable.js from bsd+patents to mit.
+- sep 26: [[https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html][react 16 (fiber)]]. react 16 shipped the fiber rewrite with fragments, error boundaries, portals and an mit license.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2017 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2017-Q4-Review
 :EXPORT_DATE: 2017-12-31
 :END:
-** TODO Q1 2018 review                                        :review:
+*** shipped this quarter
+- oct 3: [[https://firebase.blog/posts/2017/10/introducing-cloud-firestore][cloud firestore beta]]. firebase introduced cloud firestore, a document database with richer queries than the realtime database.
+- oct 16: [[https://en.wikipedia.org/wiki/KRACK][krack wpa2 attack]]. researchers disclosed krack, a key reinstallation attack against the wpa2 wi-fi protocol.
+- oct 31: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-6/][typescript 2.6]]. typescript 2.6 added strict function types and @ts-ignore comments.
+- nov 1: [[https://blog.angular.dev/version-5-0-0-of-angular-now-available-37e414935ced][angular 5]]. angular 5.0.0 was released with the build optimizer and faster incremental aot compilation.
+- nov 1: [[https://en.wikipedia.org/wiki/Tailwind_CSS][tailwind css first release]]. adam wathan released the first public version of tailwind css, a utility-first css framework.
+- nov 13: [[https://blog.mozilla.org/en/mozilla/webassembly-in-browsers/][webassembly in all major browsers]]. mozilla announced webassembly support had shipped in firefox, chrome, safari and edge.
+- nov 14: [[https://blog.mozilla.org/en/mozilla/introducing-firefox-quantum/][firefox quantum]]. mozilla released firefox 57 quantum with a new css engine written in rust.
+- nov 15: [[https://en.wikipedia.org/wiki/Atom_(text_editor)][teletype for atom]]. github released teletype, a package for real-time collaborative editing in atom.
+*** what i built
+- golang-adventures: a bunch of little programs to learn go's syntax.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2018 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2018-Q1-Review
 :EXPORT_DATE: 2018-03-31
 :END:
-** TODO Q2 2018 review                                        :review:
+*** shipped this quarter
+- jan 3: [[https://en.wikipedia.org/wiki/Meltdown_(security_vulnerability)][meltdown and spectre disclosed]]. researchers publicly disclosed the meltdown and spectre cpu vulnerabilities affecting nearly every modern processor.
+- jan 31: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-7/][typescript 2.7]]. typescript 2.7 shipped with strict class property initialization checks and definite assignment assertions.
+- feb 16: [[https://go.dev/doc/go1.10][go 1.10]]. go 1.10 was released with build caching and test result caching in the go command.
+- feb 25: [[https://github.com/webpack/webpack/releases/tag/v4.0.0][webpack 4]]. webpack 4 was released with zero-config defaults, a mode option and faster builds.
+- feb 28: [[https://github.blog/news-insights/company-news/ddos-incident-report/][github memcached ddos]]. github survived a 1.35 tbps memcached amplification ddos attack, the largest recorded at that time.
+- mar 27: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-8/][typescript 2.8]]. typescript 2.8 added conditional types and the infer keyword.
+- mar 29: [[https://legacy.reactjs.org/blog/2018/03/29/react-v-16-3.html][react 16.3]]. react 16.3 introduced the official context api, createRef, forwardRef and new lifecycle methods.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2018 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2018-Q2-Review
 :EXPORT_DATE: 2018-06-30
 :END:
-** TODO Q3 2018 review                                        :review:
+*** shipped this quarter
+- apr 24: [[https://nodejs.org/en/blog/release/v10.0.0][node.js 10]]. node.js 10 was released with n-api stable and the experimental fs promises api.
+- may 8: [[https://firebase.blog/posts/2018/05/whats-new-at-io-2018/][ml kit for firebase]]. google announced ml kit for firebase in beta at google i/o 2018.
+- may 10: [[https://blog.rust-lang.org/2018/05/10/Rust-1.26.html][rust 1.26]]. rust 1.26 stabilized impl trait and let main return a result.
+- may 23: [[https://legacy.reactjs.org/blog/2018/05/23/react-v-16-4.html][react 16.4]]. react 16.4 added support for pointer events.
+- may 25: [[https://en.wikipedia.org/wiki/General_Data_Protection_Regulation][gdpr takes effect]]. the eu general data protection regulation became enforceable, bringing cookie and consent banners across the web.
+- may 28: [[https://www.gnu.org/software/emacs/news/NEWS.26.1][emacs 26.1]]. gnu emacs 26.1 was released with native line numbers and lisp threads.
+- may 31: [[https://devblogs.microsoft.com/typescript/announcing-typescript-2-9-2/][typescript 2.9]]. typescript 2.9 added import types and support for number and symbol keys in keyof.
+- jun 4: [[https://news.microsoft.com/2018/06/04/microsoft-to-acquire-github-for-7-5-billion/][microsoft announces github acquisition]]. microsoft announced it would acquire github for 7.5 billion dollars in stock.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2018 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2018-Q3-Review
 :EXPORT_DATE: 2018-09-30
 :END:
-** TODO Q4 2018 review                                        :review:
+*** shipped this quarter
+- jul 12: [[https://eslint.org/blog/2018/07/postmortem-for-malicious-package-publishes/][eslint-scope npm compromise]]. a malicious eslint-scope 3.7.2 was published to npm and harvested npm tokens from developers.
+- jul 30: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-0/][typescript 3.0]]. typescript 3.0 introduced project references, the unknown type and richer tuple types.
+- aug 24: [[https://go.dev/doc/go1.11][go 1.11]]. go 1.11 added preliminary module support and an experimental webassembly port.
+- aug 27: [[https://babeljs.io/blog/2018/08/27/7.0.0][babel 7]]. babel 7 was released with scoped @babel packages, typescript support and babel.config.js.
+- sep 5: [[https://legacy.reactjs.org/blog/2018/09/05/react-v-16-5.html][react 16.5]]. react 16.5 added support for the react devtools profiler.
+- sep 17: [[https://www.gatsbyjs.com/blog/2018-09-17-gatsby-v2][gatsby v2]]. gatsby v2 was released on webpack 4, babel 7 and react 16.5 with faster builds.
+- sep 19: [[https://nextjs.org/blog/next-7][next.js 7]]. next.js 7 shipped with webpack 4, babel 7 and much faster boot and rebuild times.
+- sep 27: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-1/][typescript 3.1]]. typescript 3.1 added mappable tuple and array types.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2018 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2018-Q4-Review
 :EXPORT_DATE: 2018-12-31
 :END:
-** TODO Q1 2019 review                                        :review:
+*** shipped this quarter
+- oct 1: [[https://legacy.reactjs.org/blog/2018/10/01/create-react-app-v2.html][create react app 2.0]]. create react app 2.0 shipped with babel 7, webpack 4, sass and css modules support.
+- oct 16: [[https://github.blog/news-insights/product-news/action-demos/][github actions announced]]. github announced actions as a limited beta at github universe 2018.
+- oct 23: [[https://legacy.reactjs.org/blog/2018/10/23/react-v-16-6.html][react 16.6]]. react 16.6 added react.lazy, react.memo and contexttype.
+- oct 25: [[https://legacy.reactjs.org/blog/2018/11/13/react-conf-recap.html][react hooks introduced]]. the react team presented the hooks proposal at react conf 2018.
+- oct 26: [[https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/][microsoft completes github acquisition]]. microsoft closed its acquisition of github and nat friedman became ceo.
+- nov 26: [[https://blog.npmjs.org/post/180565383195/details-about-the-event-stream-incident][event-stream incident]]. a malicious flatmap-stream dependency in the event-stream npm package was disclosed, targeting a bitcoin wallet.
+- nov 29: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-2/][typescript 3.2]]. typescript 3.2 added strict bind, call and apply checking and bigint support.
+- dec 6: [[https://blog.rust-lang.org/2018/12/06/Rust-1.31-and-rust-2018.html][rust 2018 edition]]. rust 1.31 shipped the rust 2018 edition with non-lexical lifetimes and module system changes.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2019 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2019-Q1-Review
 :EXPORT_DATE: 2019-03-31
 :END:
-** TODO Q2 2019 review                                        :review:
+*** shipped this quarter
+- jan 7: [[https://github.blog/news-insights/product-news/new-year-new-github/][github free private repositories]]. github made unlimited private repositories free for accounts with up to three collaborators.
+- jan 31: [[https://firebase.googleblog.com/2019/01/cloud-firestore-in-general-availability.html][cloud firestore general availability]]. google announced that cloud firestore left beta and became generally available.
+- jan 31: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-3/][typescript 3.3]]. typescript 3.3 improved calling union types and sped up incremental composite project builds.
+- feb 6: [[https://legacy.reactjs.org/blog/2019/02/06/react-v16.8.0.html][react 16.8 (hooks)]]. react 16.8 shipped the first stable release of hooks.
+- feb 11: [[https://nextjs.org/blog/next-8][next.js 8]]. next.js 8 added serverless deployment mode and reduced build memory usage.
+- feb 25: [[https://go.dev/doc/go1.12][go 1.12]]. go 1.12 was released with opt-in tls 1.3 support and improved module handling.
+- mar 12: [[https://openjsf.org/blog/node-js-foundation-and-js-foundation-merge-to-form-openjs-foundation][openjs foundation formed]]. the node.js foundation and js foundation merged to form the openjs foundation.
+- mar 29: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-4/][typescript 3.4]]. typescript 3.4 added the incremental flag, const assertions and readonly array syntax.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2019 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2019-Q2-Review
 :EXPORT_DATE: 2019-06-30
 :END:
-** TODO Q3 2019 review                                        :review:
+*** shipped this quarter
+- apr 22: [[https://svelte.dev/blog/svelte-3-rethinking-reactivity][svelte 3]]. svelte 3 was released, moving reactivity into the language via the compiler.
+- apr 23: [[https://nodejs.org/en/blog/release/v12.0.0][node.js 12]]. node.js 12 was released with a newer v8, tls 1.3 and faster startup.
+- may 2: [[https://code.visualstudio.com/blogs/2019/05/02/remote-development][vs code remote development]]. microsoft announced vs code remote development extensions for ssh, containers and wsl.
+- may 6: [[https://devblogs.microsoft.com/commandline/introducing-windows-terminal/][windows terminal and wsl 2 announced]]. microsoft announced windows terminal and wsl 2 with a real linux kernel at build 2019.
+- may 13: [[https://tailwindcss.com/blog/tailwind-css-v1-0][tailwind css 1.0]]. tailwind css reached its first stable 1.0 release.
+- may 23: [[https://github.blog/news-insights/product-news/announcing-github-sponsors-a-new-way-to-contribute-to-open-source/][github sponsors]]. github launched sponsors, letting users fund open source developers directly.
+- may 28: [[https://blog.angular.dev/version-8-of-angular-smaller-bundles-cli-apis-and-alignment-with-the-ecosystem-af0261112a27][angular 8]]. angular 8 was released with differential loading and an opt-in ivy preview.
+- may 29: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-5/][typescript 3.5]]. typescript 3.5 added the omit helper type and faster type checking.
+*** what i built
+- followed a udemy react course end to end: react-complete-guide and its assignments.
+- basic-burger-builder-app: make burgers in a basic react app.
+- http-requests-reactjs: a web app that makes http requests from react.
+- learning-redux: a basic redux and react app.
+- resistor-color-duo: an exercism solution.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2019 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2019-Q3-Review
 :EXPORT_DATE: 2019-09-30
 :END:
-** TODO Q4 2019 review                                        :review:
+*** shipped this quarter
+- jul 2: [[https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/][cloudflare regex outage]]. a badly behaved waf regular expression exhausted cpu and took cloudflare's network down for 27 minutes.
+- jul 8: [[https://nextjs.org/blog/next-9][next.js 9]]. next.js 9 added built-in typescript support, dynamic route segments and api routes.
+- aug 8: [[https://legacy.reactjs.org/blog/2019/08/08/react-v16.9.0.html][react 16.9]]. react 16.9 added the profiler api and async act, and renamed unsafe lifecycle methods.
+- aug 8: [[https://github.blog/news-insights/product-news/github-actions-now-supports-ci-cd/][github actions gains ci/cd]]. github announced built-in ci/cd for actions, free for public repositories.
+- aug 28: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-6/][typescript 3.6]]. typescript 3.6 added stricter generator typing and more accurate array spread.
+- sep 3: [[https://go.dev/doc/go1.13][go 1.13]]. go 1.13 added new number literal syntax, error wrapping and the default module proxy.
+*** what i built
+- kana-practice: a react app for drilling the kana.
+- speed-solve-timer: keeps track of cube solve times.
+- invoy-sir: an invoice app.
+- tic-tic: a simple game of tic tac toe.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2019 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2019-Q4-Review
 :EXPORT_DATE: 2019-12-31
 :END:
-** TODO Q1 2020 review                                        :review:
+*** shipped this quarter
+- oct 22: [[https://nodejs.org/en/blog/release/v13.0.0][node.js 13]]. node.js 13 was released as the new current line while node 12 entered long-term support.
+- oct 24: [[https://legacy.reactjs.org/blog/2019/10/22/react-release-channels.html][react concurrent mode preview]]. the react team published experimental concurrent mode and suspense for data fetching at react conf 2019.
+- nov 5: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-7/][typescript 3.7]]. typescript 3.7 added optional chaining and nullish coalescing.
+- nov 7: [[https://blog.rust-lang.org/2019/11/07/Rust-1.39.0.html][rust 1.39 (async/await)]]. rust 1.39 stabilized async/await syntax.
+- nov 13: [[https://github.blog/news-insights/product-news/universe-day-one/][github actions generally available]]. github actions and github packages became generally available at github universe 2019.
+- nov 27: [[https://github.com/gohugoio/hugo/releases/tag/v0.60.0][hugo 0.60.0]]. hugo 0.60.0 made goldmark the default markdown renderer, replacing blackfriday.
+- dec 5: [[https://www.w3.org/press-releases/2019/wasm/][webassembly becomes a w3c recommendation]]. the w3c published the webassembly core specification as an official web standard.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2020 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2020-Q1-Review
 :EXPORT_DATE: 2020-03-31
 :END:
-** TODO Q2 2020 review                                        :review:
+*** shipped this quarter
+- jan 15: [[https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/][chromium-based microsoft edge]]. microsoft released the stable chromium-based version of its edge browser.
+- jan 24: [[https://dev.to/arcanis/introducing-yarn-2-4eh1][yarn 2]]. yarn 2 was released with plug'n'play installs on by default and a typescript rewrite.
+- feb 20: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-8/][typescript 3.8]]. typescript 3.8 added type-only imports and exports, ecmascript private fields and top-level await.
+- feb 25: [[https://go.dev/doc/go1.14][go 1.14]]. go 1.14 declared module support ready for production use.
+- feb 26: [[https://legacy.reactjs.org/blog/2020/02/26/react-v16.13.0.html][react 16.13]]. react 16.13 shipped bug fixes and new deprecation warnings ahead of the next major.
+- mar 9: [[https://nextjs.org/blog/next-9-3][next.js 9.3]]. next.js 9.3 introduced getStaticProps, getStaticPaths and getServerSideProps.
+- mar 16: [[https://github.blog/news-insights/company-news/npm-is-joining-github/][github to acquire npm]]. github announced an agreement to acquire npm, inc.
+*** what i built
+- many-panda-such-food: a very basic website built with gatsby.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2020 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2020-Q2-Review
 :EXPORT_DATE: 2020-06-30
 :END:
-** TODO Q3 2020 review                                        :review:
+*** shipped this quarter
+- apr 14: [[https://github.blog/news-insights/product-news/github-is-now-free-for-teams/][github free for teams]]. github made private repositories with unlimited collaborators free for all accounts and organizations.
+- apr 21: [[https://nodejs.org/en/blog/release/v14.0.0][node.js 14]]. node.js 14 was released with diagnostic reports stable and an experimental async local storage api.
+- may 6: [[https://github.blog/news-insights/product-news/satellite-2020/][github codespaces announced]]. github announced codespaces and discussions at its online satellite event.
+- may 11: [[https://nextjs.org/blog/next-9-4][next.js 9.4]]. next.js 9.4 added fast refresh and beta incremental static regeneration.
+- may 12: [[https://devblogs.microsoft.com/typescript/announcing-typescript-3-9/][typescript 3.9]]. typescript 3.9 improved compiler speed and added ts-expect-error comments.
+- may 13: [[https://deno.com/blog/v1][deno 1.0]]. deno 1.0 was released as a secure typescript and javascript runtime built on v8 and rust.
+- jun 24: [[https://blog.angular.dev/version-10-of-angular-now-available-78960babd41][angular 10]]. angular 10 was released with stricter project settings and commonjs import warnings.
+*** what i built
+- first assembly experiments.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2020 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2020-Q3-Review
 :EXPORT_DATE: 2020-09-30
 :END:
-** TODO Q4 2020 review                                        :review:
+*** shipped this quarter
+- jul 27: [[https://nextjs.org/blog/next-9-5][next.js 9.5]]. next.js 9.5 made incremental static regeneration stable and added rewrites, redirects and headers.
+- aug 10: [[https://www.gnu.org/software/emacs/news/NEWS.27.1][emacs 27.1]]. gnu emacs 27.1 was released with native json parsing, harfbuzz text shaping and tab bars.
+- aug 11: [[https://go.dev/doc/go1.15][go 1.15]]. go 1.15 was released with a faster linker and smaller binaries.
+- aug 11: [[https://blog.mozilla.org/en/mozilla/changing-world-changing-mozilla/][mozilla layoffs]]. mozilla laid off about 250 employees, including much of the servo and mdn teams.
+- aug 20: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-0/][typescript 4.0]]. typescript 4.0 added variadic tuple types and labeled tuple elements.
+- sep 18: [[https://blog.vuejs.org/posts/vue-3-one-piece][vue 3 (one piece)]]. vue 3.0 was released with the composition api and a typescript rewrite.
+*** what i built
+- cubemer.github.io: a github pages site.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2020 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2020-Q4-Review
 :EXPORT_DATE: 2020-12-31
 :END:
-** TODO Q1 2021 review                                        :review:
+*** shipped this quarter
+- oct 1: [[https://github.blog/changelog/2020-10-01-the-default-branch-for-newly-created-repositories-is-now-main/][github default branch becomes main]]. new github repositories began using main instead of master as the default branch name.
+- oct 13: [[https://github.blog/news-insights/product-news/presenting-v7-0-0-of-the-npm-cli/][npm 7]]. npm 7 became generally available with workspaces and automatic peer dependency installation.
+- oct 20: [[https://legacy.reactjs.org/blog/2020/10/20/react-v17.html][react 17]]. react 17 was released with no new features, a new jsx transform and gradual upgrade support.
+- oct 20: [[https://nodejs.org/en/blog/release/v15.0.0][node.js 15]]. node.js 15 shipped with npm 7 and made unhandled promise rejections throw by default.
+- oct 27: [[https://nextjs.org/blog/next-10][next.js 10]]. next.js 10 introduced the image component, internationalized routing and next.js analytics.
+- nov 18: [[https://tailwindcss.com/blog/tailwindcss-v2][tailwind css 2.0]]. tailwind css 2.0 was released with a new color palette and dark mode support.
+- nov 19: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-1/][typescript 4.1]]. typescript 4.1 added template literal types and key remapping in mapped types.
+- dec 21: [[https://legacy.reactjs.org/blog/2020/12/21/data-fetching-with-react-server-components.html][react server components introduced]]. the react team published a talk and rfc introducing zero-bundle-size react server components.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2021 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2021-Q1-Review
 :EXPORT_DATE: 2021-03-31
 :END:
-** TODO Q2 2021 review                                        :review:
+*** shipped this quarter
+- feb 8: [[https://blog.rust-lang.org/2021/02/08/rust-foundation.html][rust foundation]]. the rust foundation launched as an independent nonprofit steward of the rust language, with mozilla transferring trademarks.
+- feb 16: [[https://go.dev/blog/go1.16][go 1.16]]. go 1.16 shipped with the embed package, apple silicon support and module mode on by default.
+- feb 16: [[https://vite.dev/blog/announcing-vite2][vite 2.0]]. vite 2.0 was released as a framework-agnostic dev server and bundler using esbuild for dependency pre-bundling.
+- feb 23: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-2/][typescript 4.2]]. typescript 4.2 was released with smarter type alias preservation and leading or middle rest elements in tuples.
+- mar 2: [[https://www.gatsbyjs.com/blog/gatsby-v3/][gatsby v3]]. gatsby v3 was released with incremental builds in open source, fast refresh and webpack 5.
+- mar 15: [[https://tailwindcss.com/blog/just-in-time-the-next-generation-of-tailwind-css][tailwind css jit compiler]]. tailwind labs announced a just-in-time compiler that generates styles on demand instead of purging a large stylesheet.
+- mar 25: [[https://blog.rust-lang.org/2021/03/25/Rust-1.51.0.html][rust 1.51 (const generics mvp)]]. rust 1.51 stabilized a minimal version of const generics and the new cargo feature resolver.
+- mar 29: [[https://deno.com/blog/the-deno-company][deno company]]. ryan dahl and bert belder announced the deno company with 4.9 million dollars in seed funding.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2021 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2021-Q2-Review
 :EXPORT_DATE: 2021-06-30
 :END:
-** TODO Q3 2021 review                                        :review:
+*** shipped this quarter
+- apr 20: [[https://nodejs.org/en/blog/announcements/v16-release-announce][node.js 16]]. node.js 16 was released with v8 9.0, npm 7 and prebuilt apple silicon binaries.
+- may 12: [[https://blog.angular.dev/angular-v12-is-now-available-32ed51fbfd49][angular 12]]. angular 12 was released, moving further toward ivy everywhere and deprecating view engine.
+- may 26: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-3/][typescript 4.3]]. typescript 4.3 added the override keyword, separate write types on properties and template string type improvements.
+- jun 8: [[https://legacy.reactjs.org/blog/2021/06/08/the-plan-for-react-18.html][the plan for react 18]]. the react team published the plan for react 18, introducing gradual adoption of concurrent features and a working group.
+- jun 8: [[https://astro.build/blog/introducing-astro/][astro introduced]]. astro was publicly introduced as a static site builder that ships zero client-side javascript by default.
+- jun 15: [[https://nextjs.org/blog/next-11][next.js 11]]. next.js 11 was released at next.js conf with conformance, faster starts and a create react app migration tool.
+- jun 22: [[https://en.wikipedia.org/wiki/ECMAScript_version_history][ecmascript 2021]]. ecma approved es2021, adding string replaceall, promise.any, logical assignment operators, numeric separators and weakref.
+- jun 29: [[https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/][github copilot technical preview]]. github announced copilot, an ai pair programmer powered by openai codex, as a technical preview in vs code.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2021 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2021-Q3-Review
 :EXPORT_DATE: 2021-09-30
 :END:
-** TODO Q4 2021 review                                        :review:
+*** shipped this quarter
+- aug 5: [[https://blog.vuejs.org/posts/vue-3-2][vue 3.2]]. vue 3.2 was released, making script setup and css v-bind stable and improving reactivity performance.
+- aug 11: [[https://nextjs.org/blog/next-11-1][next.js 11.1]]. next.js 11.1 shipped es modules support and previewed adoption of the rust-based swc compiler.
+- aug 13: [[https://github.blog/security/application-security/token-authentication-requirements-for-git-operations/][github ends password auth for git]]. github stopped accepting account passwords for git operations, requiring tokens or ssh keys instead.
+- aug 16: [[https://go.dev/blog/go1.17][go 1.17]]. go 1.17 was released with a register-based calling convention and pruned module graphs.
+- aug 26: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-4/][typescript 4.4]]. typescript 4.4 added control flow analysis of aliased conditions and symbol and template string index signatures.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2021 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2021-Q4-Review
 :EXPORT_DATE: 2021-12-31
 :END:
-** TODO Q1 2022 review                                        :review:
+*** shipped this quarter
+- oct 20: [[https://code.visualstudio.com/blogs/2021/10/20/vscode-dev][vscode.dev]]. microsoft launched vscode.dev, a version of vs code that runs entirely in the browser.
+- oct 21: [[https://blog.rust-lang.org/2021/10/21/Rust-1.56.0.html][rust 1.56 and rust 2021 edition]]. rust 1.56 was released together with the rust 2021 edition.
+- oct 26: [[https://nextjs.org/blog/next-12][next.js 12]]. next.js 12 replaced babel with the rust-based swc compiler and introduced middleware.
+- nov 17: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-5/][typescript 4.5]]. typescript 4.5 added the awaited type, type modifiers on import names and tail-recursion elimination on conditional types.
+- nov 22: [[https://remix.run/blog/remix-v1][remix v1]]. remix v1 was released as an open source full stack react framework under the mit license.
+- dec 9: [[https://en.wikipedia.org/wiki/Log4Shell][log4shell]]. a remote code execution vulnerability in the java logging library log4j, cve-2021-44228, was publicly disclosed.
+- dec 9: [[https://tailwindcss.com/blog/tailwindcss-v3][tailwind css v3.0]]. tailwind css v3.0 was released with the just-in-time engine always on and an extended color palette.
+- dec 14: [[https://github.com/facebook/create-react-app/releases/tag/v5.0.0][create react app 5.0]]. create react app 5.0 was released with webpack 5, jest 27, eslint 8 and tailwind support.
+*** what i built
+- wrote the first post for this blog on october 8.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2022 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2022-Q1-Review
 :EXPORT_DATE: 2022-03-31
 :END:
-** TODO Q2 2022 review                                        :review:
+*** shipped this quarter
+- feb 7: [[https://blog.vuejs.org/posts/vue-3-as-the-new-default][vue 3 becomes the default]]. vue 3 became the default version on npm and the new vue documentation site launched.
+- feb 17: [[https://nextjs.org/blog/next-12-1][next.js 12.1]]. next.js 12.1 added on-demand incremental static regeneration and made swc minification a release candidate.
+- feb 28: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-6/][typescript 4.6]]. typescript 4.6 improved control flow analysis for destructured discriminated unions and added es2022 as a target.
+- mar 9: [[https://devblogs.microsoft.com/typescript/a-proposal-for-type-syntax-in-javascript/][types as comments proposal]]. the typescript team announced a tc39 proposal to let javascript engines ignore type annotation syntax.
+- mar 15: [[https://go.dev/blog/go1.18][go 1.18 (generics)]]. go 1.18 was released with generics, built-in fuzzing and workspace mode.
+- mar 29: [[https://react.dev/blog/2022/03/29/react-v18][react 18]]. react 18 was released with concurrent rendering, automatic batching, transitions and streaming server rendering with suspense.
+*** what i built
+- put this blog in a hugo repo on sourcehut (first commit january 21).
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2022 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2022-Q2-Review
 :EXPORT_DATE: 2022-06-30
 :END:
-** TODO Q3 2022 review                                        :review:
+*** shipped this quarter
+- apr 4: [[https://lists.gnu.org/archive/html/emacs-devel/2022-04/msg00093.html][emacs 28.1]]. gnu emacs 28.1 was released with native compilation of lisp files and the modus themes built in.
+- apr 19: [[https://nodejs.org/en/blog/announcements/v18-release-announce][node.js 18]]. node.js 18 was released with a global fetch api, a built-in test runner and v8 10.1.
+- may 24: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-7/][typescript 4.7]]. typescript 4.7 added ecmascript module support for node.js and instantiation expressions.
+- jun 2: [[https://blog.angular.dev/angular-v14-is-now-available-391a6db736af][angular 14]]. angular 14 was released with standalone components in developer preview and strictly typed reactive forms.
+- jun 8: [[https://github.blog/news-insights/product-news/sunsetting-atom/][atom sunset announced]]. github announced it would sunset the atom text editor and archive its repositories on december 15, 2022.
+- jun 21: [[https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/][github copilot general availability]]. github copilot became generally available to individual developers as a paid subscription.
+- jun 22: [[https://en.wikipedia.org/wiki/ECMAScript_version_history][ecmascript 2022]]. ecma approved es2022, adding top-level await, class fields, private methods, the at method and error cause.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2022 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2022-Q3-Review
 :EXPORT_DATE: 2022-09-30
 :END:
-** TODO Q4 2022 review                                        :review:
+*** shipped this quarter
+- jul 1: [[https://blog.vuejs.org/posts/vue-2-7-naruto][vue 2.7]]. vue 2.7 was released as the final vue 2 minor, backporting the composition api and script setup.
+- jul 5: [[https://en.wikipedia.org/wiki/Bun_(software)][bun public beta]]. bun v0.1.0 was released as a javascript runtime, bundler and package manager written in zig.
+- jul 13: [[https://vite.dev/blog/announcing-vite3][vite 3.0]]. vite 3.0 was released with a new documentation site, faster cold starts and esm ssr builds by default.
+- aug 2: [[https://go.dev/blog/go1.19][go 1.19]]. go 1.19 was released with a soft memory limit for the garbage collector and revised doc comments.
+- aug 9: [[https://astro.build/blog/astro-1/][astro 1.0]]. astro 1.0 was released as a stable web framework for content-focused sites using island architecture.
+- aug 25: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-8/][typescript 4.8]]. typescript 4.8 improved intersection and union narrowing and sped up watch and incremental builds.
+- aug 25: [[https://www.heroku.com/blog/next-chapter/][heroku announces end of free tier]]. heroku announced that free dynos, free postgres and free redis would end on november 28, 2022.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2022 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2022-Q4-Review
 :EXPORT_DATE: 2022-12-31
 :END:
-** TODO Q1 2023 review                                        :review:
+*** shipped this quarter
+- oct 18: [[https://nodejs.org/en/blog/announcements/v19-release-announce][node.js 19]]. node.js 19 was released with an experimental watch mode and http keep-alive enabled by default.
+- oct 25: [[https://nextjs.org/blog/next-13][next.js 13 and turbopack]]. next.js 13 introduced the app directory with react server components and the rust-based turbopack bundler in alpha.
+- nov 15: [[https://devblogs.microsoft.com/typescript/announcing-typescript-4-9/][typescript 4.9]]. typescript 4.9 was released with the satisfies operator and auto-accessors in classes.
+- nov 16: [[https://blog.angular.dev/angular-v15-is-now-available-df7be7f2f4c8][angular 15]]. angular 15 was released with stable standalone component apis and directive composition.
+- nov 30: [[https://openai.com/index/chatgpt/][chatgpt]]. openai released chatgpt as a free research preview.
+- dec 9: [[https://vite.dev/blog/announcing-vite4][vite 4.0]]. vite 4.0 was released, upgrading to rollup 3 and adding an swc-based react plugin.
+- dec 14: [[https://svelte.dev/blog/announcing-sveltekit-1.0][sveltekit 1.0]]. sveltekit 1.0 was released as the stable application framework for svelte, built on vite.
+- dec 15: [[https://github.blog/news-insights/product-news/sunsetting-atom/][atom archived]]. github archived the atom repository and all other repositories in the atom organization.
+*** what i built
+- tracing-around: started a ray tracer.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2023 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2023-Q1-Review
 :EXPORT_DATE: 2023-03-31
 :END:
-** TODO Q2 2023 review                                        :review:
+*** shipped this quarter
+- jan 24: [[https://astro.build/blog/astro-2/][astro 2.0]]. astro 2.0 was released with content collections and hybrid static and server rendering.
+- feb 1: [[https://go.dev/blog/go1.20][go 1.20]]. go 1.20 was released with profile-guided optimization in preview and slice-to-array conversions.
+- feb 1: [[https://www.netlify.com/press/netlify-acquires-gatsby-inc-to-accelerate-adoption-of-composable-web-architectures/][netlify acquires gatsby]]. netlify announced it had acquired gatsby inc., the company behind the gatsby framework and gatsby cloud.
+- mar 6: [[https://rspack.rs/blog/announcing-0-1][rspack 0.1]]. bytedance open sourced rspack, a webpack-compatible bundler written in rust.
+- mar 14: [[https://openai.com/index/gpt-4-research/][gpt-4]]. openai released gpt-4, available through chatgpt plus and an api waitlist.
+- mar 16: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-0/][typescript 5.0]]. typescript 5.0 was released with standard decorators, const type parameters and a smaller, faster package.
+- mar 16: [[https://react.dev/blog/2023/03/16/introducing-react-dev][react.dev]]. the react team launched react.dev, new documentation that teaches react with function components and hooks.
+- mar 22: [[https://github.blog/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/][github copilot x]]. github announced copilot x, a preview of chat and voice features in the editor built on gpt-4.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2023 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2023-Q2-Review
 :EXPORT_DATE: 2023-06-30
 :END:
-** TODO Q3 2023 review                                        :review:
+*** shipped this quarter
+- apr 18: [[https://nodejs.org/en/blog/announcements/v20-release-announce][node.js 20]]. node.js 20 was released with an experimental permission model and a stable built-in test runner.
+- may 3: [[https://blog.angular.dev/angular-v16-is-here-4d7a28ec680d][angular 16]]. angular 16 was released with a developer preview of signals and non-destructive hydration.
+- may 4: [[https://nextjs.org/blog/next-13-4][next.js 13.4]]. next.js 13.4 marked the app router as stable and put turbopack in beta.
+- may 11: [[https://blog.vuejs.org/posts/vue-3-3][vue 3.3]]. vue 3.3 was released with imported type support in macros, generic components and defineoptions.
+- jun 1: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-1/][typescript 5.1]]. typescript 5.1 was released with easier implicit returns for undefined and unrelated getter and setter types.
+- jun 22: [[https://svelte.dev/blog/svelte-4][svelte 4]]. svelte 4 was released with faster hydration, smaller compiler output and a redesigned documentation site.
+- jun 27: [[https://en.wikipedia.org/wiki/ECMAScript_version_history][ecmascript 2023]]. ecma approved es2023, adding findlast, copying array methods such as tosorted, and hashbang grammar.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2023 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2023-Q3-Review
 :EXPORT_DATE: 2023-09-30
 :END:
-** TODO Q4 2023 review                                        :review:
+*** shipped this quarter
+- jul 30: [[https://lists.gnu.org/archive/html/emacs-devel/2023-07/msg00879.html][emacs 29.1]]. gnu emacs 29.1 was released with built-in tree-sitter support, eglot and use-package.
+- aug 8: [[https://go.dev/blog/go1.21][go 1.21]]. go 1.21 was released with min, max and clear builtins, the slog package and toolchain management.
+- aug 24: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-2/][typescript 5.2]]. typescript 5.2 added using declarations for explicit resource management and decorator metadata.
+- aug 29: [[https://biomejs.dev/blog/annoucing-biome/][biome announced]]. biome was announced as a community fork of the rome formatter and linter toolchain written in rust.
+- aug 30: [[https://astro.build/blog/astro-3/][astro 3.0]]. astro 3.0 was released with view transitions support, image optimization and faster rendering.
+- sep 8: [[https://bun.sh/blog/bun-v1.0][bun 1.0]]. bun 1.0 was released as a stable javascript runtime, bundler, test runner and package manager.
+- sep 15: [[https://remix.run/blog/remix-v2][remix v2]]. remix v2 was released with flat file routing by default, a new dev server with hot module reloading, and v1 future flags promoted to defaults.
+- sep 20: [[https://svelte.dev/blog/runes][svelte 5 runes]]. the svelte team introduced runes, a signal-based reactivity api planned for svelte 5.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2023 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2023-Q4-Review
 :EXPORT_DATE: 2023-12-31
 :END:
-** TODO Q1 2024 review                                        :review:
+*** shipped this quarter
+- oct 17: [[https://nodejs.org/en/blog/announcements/v21-release-announce][node.js 21]]. node.js 21 was released with stable fetch and webstreams and an experimental websocket client.
+- oct 26: [[https://nextjs.org/blog/next-14][next.js 14]]. next.js 14 was released with stable server actions and a preview of partial prerendering.
+- nov 8: [[https://blog.angular.dev/introducing-angular-v17-4d7033312e4b][angular 17]]. angular 17 was released with built-in control flow syntax, deferrable views and a new angular.dev site.
+- nov 16: [[https://vite.dev/blog/announcing-vite5][vite 5.0]]. vite 5.0 was released on rollup 4, dropping node.js versions that had reached end of life.
+- nov 20: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-3/][typescript 5.3]]. typescript 5.3 was released with import attributes and improved narrowing in switch true statements.
+- dec 5: [[https://astro.build/blog/astro-4/][astro 4.0]]. astro 4.0 was released with a dev toolbar, stable internationalization routing and new view transition apis.
+- dec 28: [[https://blog.vuejs.org/posts/vue-3-4][vue 3.4]]. vue 3.4 was released with a rewritten template parser and a stable definemodel macro.
+- dec 31: [[https://v2.vuejs.org/eol/][vue 2 end of life]]. vue 2 reached end of life and stopped receiving fixes or security updates.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2024 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2024-Q1-Review
 :EXPORT_DATE: 2024-03-31
 :END:
-** TODO Q2 2024 review                                        :review:
+*** shipped this quarter
+- feb 6: [[https://go.dev/blog/go1.22][go 1.22]]. go 1.22 shipped with per-iteration loop variables and range over integers.
+- feb 15: [[https://react.dev/blog/2024/02/15/react-labs-what-we-have-been-working-on-february-2024][react labs update (react compiler, react 19 plans)]]. the react team outlined the react compiler, actions and plans for the next major version.
+- mar 4: [[https://www.anthropic.com/news/claude-3-family][claude 3 model family]]. anthropic released the claude 3 family of models: haiku, sonnet and opus.
+- mar 6: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-4/][typescript 5.4]]. typescript 5.4 released with preserved narrowing in closures and the noinfer utility type.
+- mar 6: [[https://tailwindcss.com/blog/tailwindcss-v4-alpha][tailwind css v4 alpha]]. tailwind labs open-sourced the first v4 alpha, built on a new rust-assisted engine called oxide.
+- mar 21: [[https://blog.rust-lang.org/2024/03/21/Rust-1.77.0.html][rust 1.77]]. rust 1.77 stabilized c-string literals and the offset_of macro.
+- mar 29: [[https://en.wikipedia.org/wiki/XZ_Utils_backdoor][xz utils backdoor disclosed]]. andres freund reported a backdoor in xz utils 5.6.0 and 5.6.1, tracked as cve-2024-3094.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2024 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2024-Q2-Review
 :EXPORT_DATE: 2024-06-30
 :END:
-** TODO Q3 2024 review                                        :review:
+*** shipped this quarter
+- apr 1: [[https://bun.sh/blog/bun-v1.1][bun 1.1]]. bun 1.1 added native windows support.
+- apr 24: [[https://nodejs.org/en/blog/announcements/v22-release-announce][node.js 22]]. node.js 22 released with require() for es modules behind a flag and a built-in websocket client.
+- apr 25: [[https://react.dev/blog/2024/04/25/react-19-upgrade-guide][react 19 beta]]. the react 19 beta was published to npm alongside react 18.3 and an upgrade guide.
+- may 14: [[https://firebase.blog/posts/2024/05/whats-new-at-google-io/][firebase at google i/o 2024]]. firebase announced data connect, app hosting and genkit at google i/o 2024.
+- may 22: [[https://blog.angular.dev/angular-v18-is-now-available-e79d5ac0affe][angular 18]]. angular 18 released with experimental zoneless change detection and stable control flow syntax.
+- jun 20: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-5/][typescript 5.5]]. typescript 5.5 released with inferred type predicates and isolated declarations.
+- jun 25: [[https://sansec.io/research/polyfill-supply-chain-attack][polyfill.io supply chain attack]]. sansec reported that the polyfill.io cdn domain was serving malware to sites that embedded it.
+- jun 26: [[https://en.wikipedia.org/wiki/ECMAScript_version_history][ecmascript 2024]]. ecma's general assembly approved ecmascript 2024, adding object.groupby, promise.withresolvers and the regexp v flag.
+*** what i built
+- poroq-site: the first code for poroq.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2024 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2024-Q3-Review
 :EXPORT_DATE: 2024-09-30
 :END:
-** TODO Q4 2024 review                                        :review:
+*** shipped this quarter
+- jul 1: [[https://en.wikipedia.org/wiki/RegreSSHion][regresshion openssh vulnerability]]. qualys disclosed cve-2024-6387, a remote code execution flaw in openssh server on glibc linux.
+- jul 19: [[https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages][crowdstrike outage]]. a faulty crowdstrike falcon update crashed millions of windows machines worldwide.
+- jul 25: [[https://blog.rust-lang.org/2024/07/25/Rust-1.80.0.html][rust 1.80]]. rust 1.80 stabilized lazycell and lazylock in the standard library.
+- aug 13: [[https://go.dev/blog/go1.23][go 1.23]]. go 1.23 released with range-over-function iterators.
+- aug 28: [[https://rspack.dev/blog/announcing-1-0][rspack 1.0]]. rspack, the rust-based webpack-compatible bundler from bytedance, reached 1.0.
+- sep 3: [[https://blog.vuejs.org/posts/vue-3-5][vue 3.5]]. vue 3.5 released with a refactored reactivity system and reactive props destructure.
+- sep 9: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-6/][typescript 5.6]]. typescript 5.6 released with truthy and nullish checks and iterator helper methods.
+- sep 10: [[https://www.npmjs.com/package/express/v/5.0.0][express 5.0.0]]. express 5.0.0 was published to npm, roughly ten years after the first v5 alpha.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2024 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2024-Q4-Review
 :EXPORT_DATE: 2024-12-31
 :END:
-** TODO Q1 2025 review                                        :review:
+*** shipped this quarter
+- oct 9: [[https://deno.com/blog/v2.0][deno 2.0]]. deno 2 was announced with node and npm compatibility, package.json support and long-term support releases.
+- oct 19: [[https://www.npmjs.com/package/svelte/v/5.0.0][svelte 5]]. svelte 5.0.0 was published to npm, introducing runes for reactivity.
+- oct 21: [[https://nextjs.org/blog/next-15][next.js 15]]. next.js 15 released with react 19 support, async request apis and new caching defaults.
+- oct 29: [[https://github.blog/news-insights/product-news/bringing-developer-choice-to-copilot/][github universe 2024: multi-model copilot]]. github added claude and gemini models to copilot and previewed github spark.
+- nov 25: [[https://www.anthropic.com/news/model-context-protocol][model context protocol]]. anthropic open-sourced the model context protocol for connecting ai assistants to tools and data.
+- nov 26: [[https://vite.dev/blog/announcing-vite6][vite 6]]. vite 6 released with the experimental environment api.
+- dec 5: [[https://react.dev/blog/2024/12/05/react-19][react 19]]. react 19 became stable with actions, the use api and server components.
+- dec 18: [[https://github.blog/news-insights/product-news/github-copilot-in-vscode-free/][github copilot free]]. github launched a free tier of copilot in vs code.
+*** what i built
+- advent of code 2024.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2025 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2025-Q1-Review
 :EXPORT_DATE: 2025-03-31
 :END:
-** TODO Q2 2025 review                                        :review:
+*** shipped this quarter
+- jan 22: [[https://tailwindcss.com/blog/tailwindcss-v4][tailwind css v4.0]]. tailwind css v4.0 released with a new engine and css-first configuration.
+- jan 22: [[https://bun.sh/blog/bun-v1.2][bun 1.2]]. bun 1.2 released with a built-in postgres client, s3 api and text lockfile.
+- feb 14: [[https://react.dev/blog/2025/02/14/sunsetting-create-react-app][create-react-app sunset]]. the react team deprecated create-react-app for new apps and pointed developers to frameworks and build tools.
+- feb 20: [[https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/][rust 1.85 and the 2024 edition]]. rust 1.85 stabilized the rust 2024 edition and async closures.
+- feb 23: [[https://www.gnu.org/software/emacs/history.html][emacs 30.1]]. gnu emacs 30.1 released with native compilation enabled by default and an android port.
+- feb 24: [[https://www.anthropic.com/news/claude-3-7-sonnet][claude code research preview]]. anthropic released claude 3.7 sonnet and a research preview of the claude code command line tool.
+- mar 11: [[https://devblogs.microsoft.com/typescript/typescript-native-port/][typescript native port announced]]. microsoft announced a port of the typescript compiler to go, targeting roughly tenfold faster builds.
+- mar 21: [[https://nextjs.org/blog/cve-2025-29927][next.js middleware bypass (cve-2025-29927)]]. a critical authorization bypass in next.js middleware was publicly disclosed.
+*** what i built
+- lc3_vm: a virtual machine for the lc-3.
+- poroq.com: first commit january 9, online february 23.
+- bgnet: worked through beej's guide to network programming.
+- pushed tracing-around to github.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2025 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2025-Q2-Review
 :EXPORT_DATE: 2025-06-30
 :END:
-** TODO Q3 2025 review                                        :review:
+*** shipped this quarter
+- apr 9: [[https://firebase.blog/posts/2025/04/introducing-firebase-studio/][firebase studio]]. google launched firebase studio, a browser-based ai development environment, at cloud next.
+- may 6: [[https://nodejs.org/en/blog/release/v24.0.0][node.js 24]]. node.js 24 released with v8 13.6 and npm 11.
+- may 19: [[https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/][github copilot coding agent]]. github announced an asynchronous copilot coding agent that works on assigned issues and opens pull requests.
+- may 22: [[https://www.anthropic.com/news/claude-4][claude 4 and claude code 1.0]]. anthropic released claude opus 4 and sonnet 4 and made claude code generally available.
+- may 28: [[https://github.com/angular/angular/releases/tag/20.0.0][angular 20]]. angular 20 released with stable signal apis and zoneless change detection in developer preview.
+- jun 10: [[https://voidzero.dev/posts/announcing-oxlint-1-stable][oxlint 1.0]]. oxlint, the rust-based javascript linter from the oxc project, reached 1.0.
+- jun 17: [[https://biomejs.dev/blog/biome-v2/][biome v2]]. biome 2.0 released with type-aware lint rules that do not require the typescript compiler.
+- jun 24: [[https://vite.dev/blog/announcing-vite7][vite 7]]. vite 7 released, requiring node.js 20.19 or newer and changing the default browser target.
+*** what i built
+- thasso: started the hugo theme this blog uses (first commit april 6).
+- learning go: notes, boot.dev exercises and some project euler.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2025 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2025-Q3-Review
 :EXPORT_DATE: 2025-09-30
 :END:
-** TODO Q4 2025 review                                        :review:
+*** shipped this quarter
+- jul 8: [[https://en.wikipedia.org/wiki/Glitch_(company)][glitch hosting shut down]]. glitch ended hosting of user projects on its platform.
+- jul 15: [[https://nuxt.com/blog/v4][nuxt 4]]. nuxt 4.0.0 was published with a new app directory structure.
+- aug 1: [[https://devblogs.microsoft.com/typescript/announcing-typescript-5-9/][typescript 5.9]]. typescript 5.9 released with import defer support and a slimmer tsc --init.
+- aug 7: [[https://openai.com/index/introducing-gpt-5/][gpt-5]]. openai released gpt-5.
+- aug 12: [[https://go.dev/blog/go1.25][go 1.25]]. go 1.25 released with container-aware gomaxprocs and an experimental garbage collector.
+- sep 8: [[https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised][chalk and debug npm compromise]]. a phished maintainer account was used to publish malicious versions of chalk, debug and other npm packages.
+- sep 15: [[https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem][shai-hulud npm worm]]. a self-replicating worm named shai-hulud began spreading through npm packages and stealing credentials.
+- sep 29: [[https://www.anthropic.com/news/claude-sonnet-4-5][claude sonnet 4.5 and claude code 2.0]]. anthropic released claude sonnet 4.5 together with claude code 2.0.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2025 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2025-Q4-Review
 :EXPORT_DATE: 2025-12-31
 :END:
-** TODO Q1 2026 review                                        :review:
+*** shipped this quarter
+- oct 1: [[https://react.dev/blog/2025/10/01/react-19-2][react 19.2]]. react 19.2 released with the activity component and useeffectevent.
+- oct 7: [[https://react.dev/blog/2025/10/07/introducing-the-react-foundation][react foundation announced]]. meta announced that react and react native would move to a new react foundation.
+- oct 10: [[https://bun.com/blog/bun-v1.3][bun 1.3]]. bun 1.3 released with a full-stack dev server and built-in mysql and redis clients.
+- oct 21: [[https://nextjs.org/blog/next-16][next.js 16]]. next.js 16 released with turbopack as the default bundler and cache components.
+- nov 19: [[https://github.com/angular/angular/releases/tag/21.0.0][angular 21]]. angular 21.0.0 was released, with new apps zoneless by default.
+- nov 24: [[https://www.wiz.io/blog/shai-hulud-2-0-ongoing-supply-chain-attack][shai-hulud 2.0]]. a second wave of the shai-hulud worm compromised hundreds of npm packages.
+- dec 2: [[https://bun.com/blog/bun-joins-anthropic][bun joins anthropic]]. anthropic acquired bun, which stayed open source under the mit license.
+- dec 3: [[https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components][react2shell (cve-2025-55182)]]. a critical remote code execution vulnerability in react server components was disclosed.
+*** what i built
+- back to assembly in december.
+- started tree-climb on december 31.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q1 2026 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2026-Q1-Review
 :EXPORT_DATE: 2026-03-31
 :END:
-** TODO Q2 2026 review                                        :review:
+*** shipped this quarter
+- jan 16: [[https://astro.build/blog/joining-cloudflare/][astro joins cloudflare]]. the astro technology company announced it was joining cloudflare, with astro remaining open source.
+- feb 6: [[https://eslint.org/blog/2026/02/eslint-v10.0.0-released/][eslint 10]]. eslint 10.0.0 was released, removing the legacy eslintrc configuration system.
+- feb 10: [[https://go.dev/blog/go1.26][go 1.26]]. go 1.26 was released.
+- mar 10: [[https://www.npmjs.com/package/astro/v/6.0.0][astro 6]]. astro 6.0.0 was published to npm.
+- mar 12: [[https://vite.dev/blog/announcing-vite8][vite 8]]. vite 8 released with rolldown, the rust bundler, replacing esbuild and rollup.
+- mar 23: [[https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/][typescript 6.0]]. typescript 6.0 released as the last major version built on the javascript-based compiler.
+- mar 31: [[https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-actor-targets-axios-npm-package/][axios npm compromise]]. malicious axios versions 1.14.1 and 0.30.4 were live on npm for about three hours.
+*** what i built
+- tree-climb went online at tc.poroq.com on january 5.
+- piecemill: a scheduling optimizer in react, typescript, go and pocketbase.
+- redirects-counter.
+- briefing-agent: a morning news brief sent to a telegram bot.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q2 2026 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2026-Q2-Review
 :EXPORT_DATE: 2026-06-30
 :END:
-** TODO Q3 2026 review                                        :review:
+*** shipped this quarter
+- apr 21: [[https://devblogs.microsoft.com/typescript/announcing-typescript-7-0-beta/][typescript 7.0 beta]]. microsoft released the first beta of typescript 7.0, the go-based native compiler.
+- may 5: [[https://nodejs.org/en/blog/release/v26.0.0][node.js 26]]. node.js 26 released with the temporal api enabled by default.
+- may 7: [[https://voidzero.dev/posts/announcing-rolldown-1-0][rolldown 1.0]]. rolldown, the rust-based javascript bundler behind vite 8, reached 1.0 stable.
+- may 11: [[https://tanstack.com/blog/npm-supply-chain-compromise-postmortem][tanstack npm compromise (mini shai-hulud)]]. 84 malicious versions across 42 tanstack npm packages were published through a poisoned ci pipeline.
+- may 19: [[https://firebase.blog/posts/2026/05/google-io-2026-announcements][firebase at google i/o 2026]]. firebase published its google i/o 2026 announcements, centered on agent-led development.
+- jun 3: [[https://github.com/angular/angular/releases/tag/22.0.0][angular 22]]. angular 22.0.0 was released.
+- jun 4: [[https://voidzero.dev/posts/voidzero-cloudflare][voidzero joins cloudflare]]. cloudflare acquired voidzero, the company behind vite, vitest, rolldown and oxc.
+- jun 30: [[https://ecma-international.org/news/ecma-international-approves-new-standards-11/][ecmascript 2026]]. ecma's general assembly approved ecmascript 2026, the 17th edition of ecma-262.
+*** what i built
+- bb and underpriced, two more poroq apps.
+- a poker app on poroq.com in june.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q3 2026 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2026-Q3-Review
 :EXPORT_DATE: 2026-09-30
 :END:
-** TODO Q4 2026 review                                        :review:
+*** shipped this quarter
+- jul 8: [[https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/][typescript 7.0]]. typescript 7.0 shipped as the first stable release of the compiler ported to go.
+- jul 8: [[https://bun.com/blog/bun-in-rust][bun in rust]]. the bun team published its account of rewriting the runtime from zig to rust.
+- aug 4: [[https://www.elastic.co/security-labs/shai-hulud-chaindrop-npm-supply-chain][chaindrop npm worm]]. a worm named chaindrop began spreading through npm after the keyv maintainer's github account was compromised.
+- aug 19: [[https://go.dev/blog/go1.27][go 1.27]]. go 1.27 released with generic methods and the encoding/json/v2 package.
+- aug 20: [[https://bun.com/blog/bun-v1.4][bun 1.4]]. bun 1.4 shipped as the first stable release running on the rust rewrite.
+- aug 24: [[https://lists.gnu.org/archive/html/emacs-devel/2026-08/msg00599.html][emacs 31.1]]. gnu emacs 31.1 released with terminal mouse support enabled by default.
+- aug 31: [[https://remix.run/blog/remix-3-release-candidate][remix 3 release candidate]]. the remix team published the first release candidate of remix 3.
+- sep 9: [[https://react.dev/blog/2026/09/09/react-19-3][react 19.3]]. react 19.3 released with view transitions and fragment refs marked stable.
+*** what i built
+- botánica: a tarot reading app, started july 11.
+- prediger.
+- feather.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
+
+** DONE Q4 2026 review :review:
 :PROPERTIES:
 :EXPORT_FILE_NAME: 2026-Q4-Review
 :EXPORT_DATE: 2026-12-31
 :END:
+*** shipped this quarter
+- oct 1: [[https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.0.0][sveltekit 3]]. sveltekit 3.0.0 was released, requiring vite 8.
+- oct 9: [[https://deno.com/blog/cloudflare][deno joins cloudflare]]. deno announced it was joining cloudflare, with deno deploy scheduled to shut down six months later.
+- oct 28: [[https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/][github universe 2026]]. github universe 2026 opened in san francisco, where github announced copilot fusion.
+- nov 17: [[https://github.com/solidjs/solid/releases/tag/solid-js%402.0.0][solid 2.0]]. solid-js 2.0.0 was released with async handling built into the reactive core.
+- dec 17: [[https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/][typescript 7.1]]. typescript 7.1 released with a new compiler api for the go-based compiler.
+- dec 18: [[https://www.npmjs.com/package/bun/v/1.5.0][bun 1.5]]. bun 1.5.0 was published to npm.
+*** what i built
+- helix-halloween in october.
+- psv: a platonic solid viewer in three.js, at psv.poroq.com.
+- retired most of the poroq apps and moved the rest to a new server in december.
+- moved this blog off sourcehut: github for the source, my own server to build and serve it.
+
+-----
+
+/the fine print: this review was backfilled in january 2027. drafts existed at some point, never a formal review. they mostly never made it out of the bookmarks page or my throwaway text files because i was embarrassed. fuck embarrassment./
